@@ -1,0 +1,10 @@
+constant: covering-design-14-4-3
+bound: lower
+value: 91
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.CoveringDesignSchonheim
+  theorem: LeapsInBounds.Proofs.CoveringDesignSchonheim.lower_14_4_3
+submitted_by: daniel-munro
+date: 2026-12-17
+notes: "Schönheim's bound (1964), iterated: the blocks through a point, with the point removed, cover the other points, so C(14,4,3) >= ceil((14/4) C(13,3,2)). Proved in general in Lean and evaluated by decide. Formalized by an AI agent, Claude Opus 5.5 (Claude Code)."

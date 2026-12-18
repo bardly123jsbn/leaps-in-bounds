@@ -4371,3 +4371,903 @@ ramsey-multiplicity-7:
   image:
     generated: ramsey-multiplicity-7.svg
     alt_text: "Grid of the 1024 elements of the group Z2^10, colored by the edge color they give a Cayley graph"
+
+covering-design-4-3-2:
+  image:
+    generated: covering-design-4-3-2.svg
+    alt_text: "Covering design of 3 blocks of 3 of the points 1 to 4, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-5-3-2:
+  image:
+    generated: covering-design-5-3-2.svg
+    alt_text: "Covering design of 4 blocks of 3 of the points 1 to 5, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-5-4-2:
+  image:
+    generated: covering-design-5-4-2.svg
+    alt_text: "Covering design of 3 blocks of 4 of the points 1 to 5, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-5-4-3:
+  image:
+    generated: covering-design-5-4-3.svg
+    alt_text: "Covering design of 4 blocks of 4 of the points 1 to 5, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-6-3-2:
+  image:
+    generated: covering-design-6-3-2.svg
+    alt_text: "Covering design of 6 blocks of 3 of the points 1 to 6, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-6-4-2:
+  image:
+    generated: covering-design-6-4-2.svg
+    alt_text: "Covering design of 3 blocks of 4 of the points 1 to 6, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-6-4-3:
+  image:
+    generated: covering-design-6-4-3.svg
+    alt_text: "Covering design of 6 blocks of 4 of the points 1 to 6, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-6-5-2:
+  image:
+    generated: covering-design-6-5-2.svg
+    alt_text: "Covering design of 3 blocks of 5 of the points 1 to 6, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-6-5-3:
+  image:
+    generated: covering-design-6-5-3.svg
+    alt_text: "Covering design of 4 blocks of 5 of the points 1 to 6, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-6-5-4:
+  image:
+    generated: covering-design-6-5-4.svg
+    alt_text: "Covering design of 5 blocks of 5 of the points 1 to 6, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-3-2:
+  image:
+    generated: covering-design-7-3-2.svg
+    alt_text: "The Fano plane: 7 blocks of 3 of the points 1 to 7, every pair of points in exactly one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-4-2:
+  image:
+    generated: covering-design-7-4-2.svg
+    alt_text: "Covering design of 5 blocks of 4 of the points 1 to 7, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-4-3:
+  image:
+    generated: covering-design-7-4-3.svg
+    alt_text: "Covering design of 12 blocks of 4 of the points 1 to 7, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-5-2:
+  image:
+    generated: covering-design-7-5-2.svg
+    alt_text: "Covering design of 3 blocks of 5 of the points 1 to 7, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-5-3:
+  image:
+    generated: covering-design-7-5-3.svg
+    alt_text: "Covering design of 5 blocks of 5 of the points 1 to 7, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-5-4:
+  image:
+    generated: covering-design-7-5-4.svg
+    alt_text: "Covering design of 9 blocks of 5 of the points 1 to 7, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-6-2:
+  image:
+    generated: covering-design-7-6-2.svg
+    alt_text: "Covering design of 3 blocks of 6 of the points 1 to 7, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-6-3:
+  image:
+    generated: covering-design-7-6-3.svg
+    alt_text: "Covering design of 4 blocks of 6 of the points 1 to 7, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-6-4:
+  image:
+    generated: covering-design-7-6-4.svg
+    alt_text: "Covering design of 5 blocks of 6 of the points 1 to 7, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-7-6-5:
+  image:
+    generated: covering-design-7-6-5.svg
+    alt_text: "Covering design of 6 blocks of 6 of the points 1 to 7, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-3-2:
+  image:
+    generated: covering-design-8-3-2.svg
+    alt_text: "Covering design of 11 blocks of 3 of the points 1 to 8, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-4-2:
+  image:
+    generated: covering-design-8-4-2.svg
+    alt_text: "Covering design of 6 blocks of 4 of the points 1 to 8, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-4-3:
+  image:
+    generated: covering-design-8-4-3.svg
+    alt_text: "Covering design of 14 blocks of 4 of the points 1 to 8, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-5-2:
+  image:
+    generated: covering-design-8-5-2.svg
+    alt_text: "Covering design of 4 blocks of 5 of the points 1 to 8, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-5-3:
+  image:
+    generated: covering-design-8-5-3.svg
+    alt_text: "Covering design of 8 blocks of 5 of the points 1 to 8, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-5-4:
+  image:
+    generated: covering-design-8-5-4.svg
+    alt_text: "Covering design of 20 blocks of 5 of the points 1 to 8, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-6-2:
+  image:
+    generated: covering-design-8-6-2.svg
+    alt_text: "Covering design of 3 blocks of 6 of the points 1 to 8, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-6-3:
+  image:
+    generated: covering-design-8-6-3.svg
+    alt_text: "Covering design of 4 blocks of 6 of the points 1 to 8, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-6-4:
+  image:
+    generated: covering-design-8-6-4.svg
+    alt_text: "Covering design of 7 blocks of 6 of the points 1 to 8, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-6-5:
+  image:
+    generated: covering-design-8-6-5.svg
+    alt_text: "Covering design of 12 blocks of 6 of the points 1 to 8, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-7-2:
+  image:
+    generated: covering-design-8-7-2.svg
+    alt_text: "Covering design of 3 blocks of 7 of the points 1 to 8, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-7-3:
+  image:
+    generated: covering-design-8-7-3.svg
+    alt_text: "Covering design of 4 blocks of 7 of the points 1 to 8, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-7-4:
+  image:
+    generated: covering-design-8-7-4.svg
+    alt_text: "Covering design of 5 blocks of 7 of the points 1 to 8, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-7-5:
+  image:
+    generated: covering-design-8-7-5.svg
+    alt_text: "Covering design of 6 blocks of 7 of the points 1 to 8, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-8-7-6:
+  image:
+    generated: covering-design-8-7-6.svg
+    alt_text: "Covering design of 7 blocks of 7 of the points 1 to 8, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-3-2:
+  image:
+    generated: covering-design-9-3-2.svg
+    alt_text: "Covering design of 12 blocks of 3 of the points 1 to 9, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-4-2:
+  image:
+    generated: covering-design-9-4-2.svg
+    alt_text: "Covering design of 8 blocks of 4 of the points 1 to 9, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-4-3:
+  image:
+    generated: covering-design-9-4-3.svg
+    alt_text: "Covering design of 25 blocks of 4 of the points 1 to 9, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-5-2:
+  image:
+    generated: covering-design-9-5-2.svg
+    alt_text: "Covering design of 5 blocks of 5 of the points 1 to 9, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-5-3:
+  image:
+    generated: covering-design-9-5-3.svg
+    alt_text: "Covering design of 12 blocks of 5 of the points 1 to 9, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-5-4:
+  image:
+    generated: covering-design-9-5-4.svg
+    alt_text: "Covering design of 30 blocks of 5 of the points 1 to 9, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-6-2:
+  image:
+    generated: covering-design-9-6-2.svg
+    alt_text: "Covering design of 3 blocks of 6 of the points 1 to 9, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-6-3:
+  image:
+    generated: covering-design-9-6-3.svg
+    alt_text: "Covering design of 7 blocks of 6 of the points 1 to 9, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-6-4:
+  image:
+    generated: covering-design-9-6-4.svg
+    alt_text: "Covering design of 12 blocks of 6 of the points 1 to 9, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-6-5:
+  image:
+    generated: covering-design-9-6-5.svg
+    alt_text: "Covering design of 30 blocks of 6 of the points 1 to 9, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-7-2:
+  image:
+    generated: covering-design-9-7-2.svg
+    alt_text: "Covering design of 3 blocks of 7 of the points 1 to 9, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-7-3:
+  image:
+    generated: covering-design-9-7-3.svg
+    alt_text: "Covering design of 4 blocks of 7 of the points 1 to 9, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-7-4:
+  image:
+    generated: covering-design-9-7-4.svg
+    alt_text: "Covering design of 6 blocks of 7 of the points 1 to 9, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-7-5:
+  image:
+    generated: covering-design-9-7-5.svg
+    alt_text: "Covering design of 9 blocks of 7 of the points 1 to 9, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-7-6:
+  image:
+    generated: covering-design-9-7-6.svg
+    alt_text: "Covering design of 16 blocks of 7 of the points 1 to 9, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-8-2:
+  image:
+    generated: covering-design-9-8-2.svg
+    alt_text: "Covering design of 3 blocks of 8 of the points 1 to 9, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-8-3:
+  image:
+    generated: covering-design-9-8-3.svg
+    alt_text: "Covering design of 4 blocks of 8 of the points 1 to 9, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-8-4:
+  image:
+    generated: covering-design-9-8-4.svg
+    alt_text: "Covering design of 5 blocks of 8 of the points 1 to 9, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-8-5:
+  image:
+    generated: covering-design-9-8-5.svg
+    alt_text: "Covering design of 6 blocks of 8 of the points 1 to 9, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-8-6:
+  image:
+    generated: covering-design-9-8-6.svg
+    alt_text: "Covering design of 7 blocks of 8 of the points 1 to 9, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-9-8-7:
+  image:
+    generated: covering-design-9-8-7.svg
+    alt_text: "Covering design of 8 blocks of 8 of the points 1 to 9, every set of 7 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-3-2:
+  image:
+    generated: covering-design-10-3-2.svg
+    alt_text: "Covering design of 17 blocks of 3 of the points 1 to 10, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-4-2:
+  image:
+    generated: covering-design-10-4-2.svg
+    alt_text: "Covering design of 9 blocks of 4 of the points 1 to 10, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-4-3:
+  image:
+    generated: covering-design-10-4-3.svg
+    alt_text: "Covering design of 30 blocks of 4 of the points 1 to 10, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-5-2:
+  image:
+    generated: covering-design-10-5-2.svg
+    alt_text: "Covering design of 6 blocks of 5 of the points 1 to 10, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-5-3:
+  image:
+    generated: covering-design-10-5-3.svg
+    alt_text: "Covering design of 17 blocks of 5 of the points 1 to 10, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-5-4:
+  image:
+    generated: covering-design-10-5-4.svg
+    alt_text: "Covering design of 51 blocks of 5 of the points 1 to 10, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-6-2:
+  image:
+    generated: covering-design-10-6-2.svg
+    alt_text: "Covering design of 4 blocks of 6 of the points 1 to 10, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-6-3:
+  image:
+    generated: covering-design-10-6-3.svg
+    alt_text: "Covering design of 10 blocks of 6 of the points 1 to 10, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-6-4:
+  image:
+    generated: covering-design-10-6-4.svg
+    alt_text: "Covering design of 20 blocks of 6 of the points 1 to 10, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-6-5:
+  image:
+    generated: covering-design-10-6-5.svg
+    alt_text: "Covering design of 50 blocks of 6 of the points 1 to 10, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-7-2:
+  image:
+    generated: covering-design-10-7-2.svg
+    alt_text: "Covering design of 3 blocks of 7 of the points 1 to 10, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-7-3:
+  image:
+    generated: covering-design-10-7-3.svg
+    alt_text: "Covering design of 6 blocks of 7 of the points 1 to 10, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-7-4:
+  image:
+    generated: covering-design-10-7-4.svg
+    alt_text: "Covering design of 10 blocks of 7 of the points 1 to 10, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-7-5:
+  image:
+    generated: covering-design-10-7-5.svg
+    alt_text: "Covering design of 20 blocks of 7 of the points 1 to 10, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-7-6:
+  image:
+    generated: covering-design-10-7-6.svg
+    alt_text: "Covering design of 45 blocks of 7 of the points 1 to 10, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-8-2:
+  image:
+    generated: covering-design-10-8-2.svg
+    alt_text: "Covering design of 3 blocks of 8 of the points 1 to 10, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-8-3:
+  image:
+    generated: covering-design-10-8-3.svg
+    alt_text: "Covering design of 4 blocks of 8 of the points 1 to 10, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-8-4:
+  image:
+    generated: covering-design-10-8-4.svg
+    alt_text: "Covering design of 5 blocks of 8 of the points 1 to 10, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-8-5:
+  image:
+    generated: covering-design-10-8-5.svg
+    alt_text: "Covering design of 8 blocks of 8 of the points 1 to 10, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-8-6:
+  image:
+    generated: covering-design-10-8-6.svg
+    alt_text: "Covering design of 12 blocks of 8 of the points 1 to 10, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-10-8-7:
+  image:
+    generated: covering-design-10-8-7.svg
+    alt_text: "Covering design of 20 blocks of 8 of the points 1 to 10, every set of 7 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-3-2:
+  image:
+    generated: covering-design-11-3-2.svg
+    alt_text: "Covering design of 19 blocks of 3 of the points 1 to 11, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-4-2:
+  image:
+    generated: covering-design-11-4-2.svg
+    alt_text: "Covering design of 11 blocks of 4 of the points 1 to 11, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-4-3:
+  image:
+    generated: covering-design-11-4-3.svg
+    alt_text: "Covering design of 47 blocks of 4 of the points 1 to 11, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-5-2:
+  image:
+    generated: covering-design-11-5-2.svg
+    alt_text: "Covering design of 7 blocks of 5 of the points 1 to 11, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-5-3:
+  image:
+    generated: covering-design-11-5-3.svg
+    alt_text: "Covering design of 20 blocks of 5 of the points 1 to 11, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-5-4:
+  image:
+    generated: covering-design-11-5-4.svg
+    alt_text: "Covering design of 66 blocks of 5 of the points 1 to 11, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-6-2:
+  image:
+    generated: covering-design-11-6-2.svg
+    alt_text: "Covering design of 6 blocks of 6 of the points 1 to 11, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-6-3:
+  image:
+    generated: covering-design-11-6-3.svg
+    alt_text: "Covering design of 11 blocks of 6 of the points 1 to 11, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-6-4:
+  image:
+    generated: covering-design-11-6-4.svg
+    alt_text: "Covering design of 32 blocks of 6 of the points 1 to 11, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-6-5:
+  image:
+    generated: covering-design-11-6-5.svg
+    alt_text: "Covering design of 100 blocks of 6 of the points 1 to 11, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-7-2:
+  image:
+    generated: covering-design-11-7-2.svg
+    alt_text: "Covering design of 4 blocks of 7 of the points 1 to 11, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-7-3:
+  image:
+    generated: covering-design-11-7-3.svg
+    alt_text: "Covering design of 8 blocks of 7 of the points 1 to 11, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-7-4:
+  image:
+    generated: covering-design-11-7-4.svg
+    alt_text: "Covering design of 17 blocks of 7 of the points 1 to 11, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-7-5:
+  image:
+    generated: covering-design-11-7-5.svg
+    alt_text: "Covering design of 34 blocks of 7 of the points 1 to 11, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-7-6:
+  image:
+    generated: covering-design-11-7-6.svg
+    alt_text: "Covering design of 84 blocks of 7 of the points 1 to 11, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-8-2:
+  image:
+    generated: covering-design-11-8-2.svg
+    alt_text: "Covering design of 3 blocks of 8 of the points 1 to 11, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-8-3:
+  image:
+    generated: covering-design-11-8-3.svg
+    alt_text: "Covering design of 5 blocks of 8 of the points 1 to 11, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-8-4:
+  image:
+    generated: covering-design-11-8-4.svg
+    alt_text: "Covering design of 9 blocks of 8 of the points 1 to 11, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-8-5:
+  image:
+    generated: covering-design-11-8-5.svg
+    alt_text: "Covering design of 16 blocks of 8 of the points 1 to 11, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-8-6:
+  image:
+    generated: covering-design-11-8-6.svg
+    alt_text: "Covering design of 29 blocks of 8 of the points 1 to 11, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-11-8-7:
+  image:
+    generated: covering-design-11-8-7.svg
+    alt_text: "Covering design of 63 blocks of 8 of the points 1 to 11, every set of 7 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-3-2:
+  image:
+    generated: covering-design-12-3-2.svg
+    alt_text: "Covering design of 24 blocks of 3 of the points 1 to 12, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-4-2:
+  image:
+    generated: covering-design-12-4-2.svg
+    alt_text: "Covering design of 12 blocks of 4 of the points 1 to 12, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-4-3:
+  image:
+    generated: covering-design-12-4-3.svg
+    alt_text: "Covering design of 57 blocks of 4 of the points 1 to 12, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-5-2:
+  image:
+    generated: covering-design-12-5-2.svg
+    alt_text: "Covering design of 9 blocks of 5 of the points 1 to 12, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-5-3:
+  image:
+    generated: covering-design-12-5-3.svg
+    alt_text: "Covering design of 29 blocks of 5 of the points 1 to 12, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-5-4:
+  image:
+    generated: covering-design-12-5-4.svg
+    alt_text: "Covering design of 113 blocks of 5 of the points 1 to 12, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-6-2:
+  image:
+    generated: covering-design-12-6-2.svg
+    alt_text: "Covering design of 6 blocks of 6 of the points 1 to 12, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-6-3:
+  image:
+    generated: covering-design-12-6-3.svg
+    alt_text: "Covering design of 15 blocks of 6 of the points 1 to 12, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-6-4:
+  image:
+    generated: covering-design-12-6-4.svg
+    alt_text: "Covering design of 41 blocks of 6 of the points 1 to 12, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-6-5:
+  image:
+    generated: covering-design-12-6-5.svg
+    alt_text: "Covering design of 132 blocks of 6 of the points 1 to 12, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-7-2:
+  image:
+    generated: covering-design-12-7-2.svg
+    alt_text: "Covering design of 5 blocks of 7 of the points 1 to 12, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-7-3:
+  image:
+    generated: covering-design-12-7-3.svg
+    alt_text: "Covering design of 11 blocks of 7 of the points 1 to 12, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-7-4:
+  image:
+    generated: covering-design-12-7-4.svg
+    alt_text: "Covering design of 24 blocks of 7 of the points 1 to 12, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-7-5:
+  image:
+    generated: covering-design-12-7-5.svg
+    alt_text: "Covering design of 59 blocks of 7 of the points 1 to 12, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-8-2:
+  image:
+    generated: covering-design-12-8-2.svg
+    alt_text: "Covering design of 3 blocks of 8 of the points 1 to 12, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-8-3:
+  image:
+    generated: covering-design-12-8-3.svg
+    alt_text: "Covering design of 6 blocks of 8 of the points 1 to 12, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-8-4:
+  image:
+    generated: covering-design-12-8-4.svg
+    alt_text: "Covering design of 12 blocks of 8 of the points 1 to 12, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-8-5:
+  image:
+    generated: covering-design-12-8-5.svg
+    alt_text: "Covering design of 26 blocks of 8 of the points 1 to 12, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-8-6:
+  image:
+    generated: covering-design-12-8-6.svg
+    alt_text: "Covering design of 51 blocks of 8 of the points 1 to 12, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-12-8-7:
+  image:
+    generated: covering-design-12-8-7.svg
+    alt_text: "Covering design of 126 blocks of 8 of the points 1 to 12, every set of 7 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-3-2:
+  image:
+    generated: covering-design-13-3-2.svg
+    alt_text: "Covering design of 26 blocks of 3 of the points 1 to 13, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-4-2:
+  image:
+    generated: covering-design-13-4-2.svg
+    alt_text: "Covering design of 13 blocks of 4 of the points 1 to 13, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-4-3:
+  image:
+    generated: covering-design-13-4-3.svg
+    alt_text: "Covering design of 78 blocks of 4 of the points 1 to 13, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-5-2:
+  image:
+    generated: covering-design-13-5-2.svg
+    alt_text: "Covering design of 10 blocks of 5 of the points 1 to 13, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-5-3:
+  image:
+    generated: covering-design-13-5-3.svg
+    alt_text: "Covering design of 34 blocks of 5 of the points 1 to 13, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-5-4:
+  image:
+    generated: covering-design-13-5-4.svg
+    alt_text: "Covering design of 157 blocks of 5 of the points 1 to 13, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-6-2:
+  image:
+    generated: covering-design-13-6-2.svg
+    alt_text: "Covering design of 7 blocks of 6 of the points 1 to 13, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-6-3:
+  image:
+    generated: covering-design-13-6-3.svg
+    alt_text: "Covering design of 21 blocks of 6 of the points 1 to 13, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-6-4:
+  image:
+    generated: covering-design-13-6-4.svg
+    alt_text: "Covering design of 66 blocks of 6 of the points 1 to 13, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-7-2:
+  image:
+    generated: covering-design-13-7-2.svg
+    alt_text: "Covering design of 6 blocks of 7 of the points 1 to 13, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-7-3:
+  image:
+    generated: covering-design-13-7-3.svg
+    alt_text: "Covering design of 13 blocks of 7 of the points 1 to 13, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-7-4:
+  image:
+    generated: covering-design-13-7-4.svg
+    alt_text: "Covering design of 30 blocks of 7 of the points 1 to 13, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-7-5:
+  image:
+    generated: covering-design-13-7-5.svg
+    alt_text: "Covering design of 78 blocks of 7 of the points 1 to 13, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-8-2:
+  image:
+    generated: covering-design-13-8-2.svg
+    alt_text: "Covering design of 4 blocks of 8 of the points 1 to 13, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-8-3:
+  image:
+    generated: covering-design-13-8-3.svg
+    alt_text: "Covering design of 10 blocks of 8 of the points 1 to 13, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-8-4:
+  image:
+    generated: covering-design-13-8-4.svg
+    alt_text: "Covering design of 18 blocks of 8 of the points 1 to 13, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-8-5:
+  image:
+    generated: covering-design-13-8-5.svg
+    alt_text: "Covering design of 42 blocks of 8 of the points 1 to 13, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-13-8-6:
+  image:
+    generated: covering-design-13-8-6.svg
+    alt_text: "Covering design of 99 blocks of 8 of the points 1 to 13, every set of 6 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-3-2:
+  image:
+    generated: covering-design-14-3-2.svg
+    alt_text: "Covering design of 33 blocks of 3 of the points 1 to 14, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-4-2:
+  image:
+    generated: covering-design-14-4-2.svg
+    alt_text: "Covering design of 18 blocks of 4 of the points 1 to 14, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-4-3:
+  image:
+    generated: covering-design-14-4-3.svg
+    alt_text: "Covering design of 91 blocks of 4 of the points 1 to 14, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-5-2:
+  image:
+    generated: covering-design-14-5-2.svg
+    alt_text: "Covering design of 12 blocks of 5 of the points 1 to 14, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-5-3:
+  image:
+    generated: covering-design-14-5-3.svg
+    alt_text: "Covering design of 43 blocks of 5 of the points 1 to 14, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-6-2:
+  image:
+    generated: covering-design-14-6-2.svg
+    alt_text: "Covering design of 7 blocks of 6 of the points 1 to 14, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-6-3:
+  image:
+    generated: covering-design-14-6-3.svg
+    alt_text: "Covering design of 25 blocks of 6 of the points 1 to 14, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-6-4:
+  image:
+    generated: covering-design-14-6-4.svg
+    alt_text: "Covering design of 80 blocks of 6 of the points 1 to 14, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-7-2:
+  image:
+    generated: covering-design-14-7-2.svg
+    alt_text: "Covering design of 6 blocks of 7 of the points 1 to 14, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-7-3:
+  image:
+    generated: covering-design-14-7-3.svg
+    alt_text: "Covering design of 15 blocks of 7 of the points 1 to 14, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-7-4:
+  image:
+    generated: covering-design-14-7-4.svg
+    alt_text: "Covering design of 44 blocks of 7 of the points 1 to 14, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-7-5:
+  image:
+    generated: covering-design-14-7-5.svg
+    alt_text: "Covering design of 138 blocks of 7 of the points 1 to 14, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-8-2:
+  image:
+    generated: covering-design-14-8-2.svg
+    alt_text: "Covering design of 5 blocks of 8 of the points 1 to 14, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-8-3:
+  image:
+    generated: covering-design-14-8-3.svg
+    alt_text: "Covering design of 11 blocks of 8 of the points 1 to 14, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-8-4:
+  image:
+    generated: covering-design-14-8-4.svg
+    alt_text: "Covering design of 24 blocks of 8 of the points 1 to 14, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-14-8-5:
+  image:
+    generated: covering-design-14-8-5.svg
+    alt_text: "Covering design of 55 blocks of 8 of the points 1 to 14, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-3-2:
+  image:
+    generated: covering-design-15-3-2.svg
+    alt_text: "Covering design of 35 blocks of 3 of the points 1 to 15, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-4-2:
+  image:
+    generated: covering-design-15-4-2.svg
+    alt_text: "Covering design of 19 blocks of 4 of the points 1 to 15, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-4-3:
+  image:
+    generated: covering-design-15-4-3.svg
+    alt_text: "Covering design of 124 blocks of 4 of the points 1 to 15, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-5-2:
+  image:
+    generated: covering-design-15-5-2.svg
+    alt_text: "Covering design of 13 blocks of 5 of the points 1 to 15, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-5-3:
+  image:
+    generated: covering-design-15-5-3.svg
+    alt_text: "Covering design of 55 blocks of 5 of the points 1 to 15, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-6-2:
+  image:
+    generated: covering-design-15-6-2.svg
+    alt_text: "Covering design of 10 blocks of 6 of the points 1 to 15, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-6-3:
+  image:
+    generated: covering-design-15-6-3.svg
+    alt_text: "Covering design of 31 blocks of 6 of the points 1 to 15, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-6-4:
+  image:
+    generated: covering-design-15-6-4.svg
+    alt_text: "Covering design of 117 blocks of 6 of the points 1 to 15, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-7-2:
+  image:
+    generated: covering-design-15-7-2.svg
+    alt_text: "Covering design of 7 blocks of 7 of the points 1 to 15, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-7-3:
+  image:
+    generated: covering-design-15-7-3.svg
+    alt_text: "Covering design of 15 blocks of 7 of the points 1 to 15, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-7-4:
+  image:
+    generated: covering-design-15-7-4.svg
+    alt_text: "Covering design of 57 blocks of 7 of the points 1 to 15, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-8-2:
+  image:
+    generated: covering-design-15-8-2.svg
+    alt_text: "Covering design of 6 blocks of 8 of the points 1 to 15, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-8-3:
+  image:
+    generated: covering-design-15-8-3.svg
+    alt_text: "Covering design of 13 blocks of 8 of the points 1 to 15, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-8-4:
+  image:
+    generated: covering-design-15-8-4.svg
+    alt_text: "Covering design of 30 blocks of 8 of the points 1 to 15, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-15-8-5:
+  image:
+    generated: covering-design-15-8-5.svg
+    alt_text: "Covering design of 89 blocks of 8 of the points 1 to 15, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-3-2:
+  image:
+    generated: covering-design-16-3-2.svg
+    alt_text: "Covering design of 43 blocks of 3 of the points 1 to 16, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-4-2:
+  image:
+    generated: covering-design-16-4-2.svg
+    alt_text: "Covering design of 20 blocks of 4 of the points 1 to 16, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-5-2:
+  image:
+    generated: covering-design-16-5-2.svg
+    alt_text: "Covering design of 15 blocks of 5 of the points 1 to 16, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-5-3:
+  image:
+    generated: covering-design-16-5-3.svg
+    alt_text: "Covering design of 65 blocks of 5 of the points 1 to 16, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-6-2:
+  image:
+    generated: covering-design-16-6-2.svg
+    alt_text: "Covering design of 10 blocks of 6 of the points 1 to 16, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-6-3:
+  image:
+    generated: covering-design-16-6-3.svg
+    alt_text: "Covering design of 38 blocks of 6 of the points 1 to 16, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-7-2:
+  image:
+    generated: covering-design-16-7-2.svg
+    alt_text: "Covering design of 8 blocks of 7 of the points 1 to 16, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-7-3:
+  image:
+    generated: covering-design-16-7-3.svg
+    alt_text: "Covering design of 24 blocks of 7 of the points 1 to 16, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-7-4:
+  image:
+    generated: covering-design-16-7-4.svg
+    alt_text: "Covering design of 76 blocks of 7 of the points 1 to 16, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-8-2:
+  image:
+    generated: covering-design-16-8-2.svg
+    alt_text: "Covering design of 6 blocks of 8 of the points 1 to 16, every set of 2 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-8-3:
+  image:
+    generated: covering-design-16-8-3.svg
+    alt_text: "Covering design of 14 blocks of 8 of the points 1 to 16, every set of 3 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-8-4:
+  image:
+    generated: covering-design-16-8-4.svg
+    alt_text: "Covering design of 30 blocks of 8 of the points 1 to 16, every set of 4 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"
+
+covering-design-16-8-5:
+  image:
+    generated: covering-design-16-8-5.svg
+    alt_text: "Covering design of 115 blocks of 8 of the points 1 to 16, every set of 5 points in at least one block, drawn as a grid with one row per block and a filled square for each of its points"

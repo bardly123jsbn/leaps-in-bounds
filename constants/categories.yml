@@ -16,6 +16,7 @@
   families:
     - golomb-ruler
     - hadamard-maxdet
+    - covering-design
 
 - msc: "05C"
   name: "Graph theory"

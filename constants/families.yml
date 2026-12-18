@@ -863,3 +863,22 @@ ramsey-multiplicity:
   parameters: [t]
   parameter_values: [[[3, 7]]]
   added_by: daniel-munro
+
+covering-design:
+  name: "Covering designs"
+  description: "$C(v,k,t)$ is the fewest $k$-element subsets, called blocks, of a $v$-element set such that every $t$-element subset lies in at least one block: a $(v,k,t)$ covering design. When every $t$-element subset lies in exactly one block, the blocks form a Steiner system and $C(v,k,t) = \\binom{v}{t} / \\binom{k}{t}$. Taking complements, $C(v,k,t)$ is also the Turán number $T(v, v-t, v-k)$: the fewest $(v-k)$-element subsets such that every $(v-t)$-element subset contains one. Schönheim (1964) proved $C(v,k,t) \\ge \\lceil \\frac{v}{k} C(v-1,k-1,t-1) \\rceil$, and Rödl (1985) proved that $C(v,k,t) \\binom{k}{t} / \\binom{v}{t} \\to 1$ as $v \\to \\infty$ for fixed $k$ and $t$, as Erdős and Hanani (1963) had conjectured. Upper bounds come from constructions, most found by computer and collected since 1995 in Gordon's La Jolla Covering Repository, and lower bounds from counting arguments, integer programming and exhaustive search. The table covers $v \\le 16$ and $k \\le 8$, with $2 \\le t < k < v$, since $C(v,k,1) = \\lceil v/k \\rceil$."
+  external_ids:
+    msc: 05B40
+    mathworld: CoveringDesign
+    wikipedia_en: Covering_design
+  display_type: grid
+  display_rows: [[2, 4], [2, 5], [2, 6], [2, 7], [2, 8], [2, 9], [2, 10], [2, 11], [2, 12], [2, 13], [2, 14], [2, 15], [2, 16], [3, 5], [3, 6], [3, 7], [3, 8], [3, 9], [3, 10], [3, 11], [3, 12], [3, 13], [3, 14], [3, 15], [3, 16], [4, 6], [4, 7], [4, 8], [4, 9], [4, 10], [4, 11], [4, 12], [4, 13], [4, 14], [4, 15], [4, 16], [5, 7], [5, 8], [5, 9], [5, 10], [5, 11], [5, 12], [5, 13], [5, 14], [5, 15], [5, 16], [6, 8], [6, 9], [6, 10], [6, 11], [6, 12], [6, 13], [6, 14], [6, 15], [6, 16], [7, 9], [7, 10], [7, 11], [7, 12], [7, 13], [7, 14], [7, 15], [7, 16]]
+  display_row_label: "C({v}, ·, {t})"
+  display_columns: [3, 4, 5, 6, 7, 8]
+  representative_image: covering-design-7-3-2
+  id_template: "covering-design-{v}-{k}-{t}"
+  name_template: "Covering number $C({v},{k},{t})$"
+  description_template: "The fewest ${k}$-element subsets of a ${v}$-element set such that every ${t}$-element subset lies in at least one of them."
+  parameters: [t, v, k]
+  parameter_values: [[2, 4, 3], [2, 5, [3, 4]], [2, 6, [3, 5]], [2, 7, [3, 6]], [2, 8, [3, 7]], [2, 9, [3, 8]], [2, 10, [3, 8]], [2, 11, [3, 8]], [2, 12, [3, 8]], [2, 13, [3, 8]], [2, 14, [3, 8]], [2, 15, [3, 8]], [2, 16, [3, 8]], [3, 5, 4], [3, 6, [4, 5]], [3, 7, [4, 6]], [3, 8, [4, 7]], [3, 9, [4, 8]], [3, 10, [4, 8]], [3, 11, [4, 8]], [3, 12, [4, 8]], [3, 13, [4, 8]], [3, 14, [4, 8]], [3, 15, [4, 8]], [3, 16, [4, 8]], [4, 6, 5], [4, 7, [5, 6]], [4, 8, [5, 7]], [4, 9, [5, 8]], [4, 10, [5, 8]], [4, 11, [5, 8]], [4, 12, [5, 8]], [4, 13, [5, 8]], [4, 14, [5, 8]], [4, 15, [5, 8]], [4, 16, [5, 8]], [5, 7, 6], [5, 8, [6, 7]], [5, 9, [6, 8]], [5, 10, [6, 8]], [5, 11, [6, 8]], [5, 12, [6, 8]], [5, 13, [6, 8]], [5, 14, [6, 8]], [5, 15, [6, 8]], [5, 16, [6, 8]], [6, 8, 7], [6, 9, [7, 8]], [6, 10, [7, 8]], [6, 11, [7, 8]], [6, 12, [7, 8]], [6, 13, [7, 8]], [6, 14, [7, 8]], [6, 15, [7, 8]], [6, 16, [7, 8]], [7, 9, 8], [7, 10, 8], [7, 11, 8], [7, 12, 8], [7, 13, 8], [7, 14, 8], [7, 15, 8], [7, 16, 8]]
+  added_by: daniel-munro

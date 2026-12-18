@@ -66,6 +66,7 @@ from certificates.families.sorting_network import network_depth, read_comparator
 from certificates.families.sphere_packing import read_periodic
 from certificates.families.tammes import read_rational_vectors
 from certificates.families.covering_code import covered_syndromes, read_words
+from certificates.families.covering_design import covering_design_check_witness, read_blocks
 from certificates.families.zarankiewicz import all_ones_rows, read_matrix
 from certificates.geometry import no_three_collinear, read_points
 from certificates.graphs import complement, diameter_at_most, edge_arrays, girth, read_graph
@@ -2561,6 +2562,33 @@ def render_covering_code(constant_id: str, q: int, n: int, R: int) -> Svg | None
     return svg
 
 
+def render_covering_design(constant_id: str, v: int, k: int, t: int) -> Svg | None:
+    """The blocks of the best known covering design, one per row in the order
+    given, with a filled square for each of its points and gray for the
+    others, in side-by-side columns of rows when there are many. Drawn only
+    for designs of at most 2048 squares in all."""
+    cert = witness(constant_id, "upper")
+    if cert is None or cert["value"] * v > 2048:
+        return None
+    covering_design_check_witness({"v": v, "k": k, "t": t}, "upper", cert["value"], cert)
+    blocks = read_blocks(read_witness_data(cert), v, k)
+    columns = 1 if len(blocks) <= 3 * v else round(math.sqrt(len(blocks) / v))
+    rows = math.ceil(len(blocks) / columns)
+    gap = 1.0
+    width = columns * v + (columns - 1) * gap
+    svg = Svg(0, 0, width, rows)
+    cells: list[list[str]] = [[], []]
+    for b, block in enumerate(blocks):
+        x0, y = (b // rows) * (v + gap), rows - 1 - b % rows
+        points = set(block.tolist())
+        for i in range(v):
+            cells[i in points].append(svg.rect(x0 + i + 0.06, y + 0.06, 0.88, 0.88))
+    radius = 1.5 if svg.scale >= 10 else 0.5
+    svg.add(svg.group(cells[0], fill=MUTED, rx=radius))
+    svg.add(svg.group(cells[1], fill=EDGE, rx=radius))
+    return svg
+
+
 ########################
 # Zarankiewicz numbers #
 ########################
@@ -2759,6 +2787,7 @@ FAMILIES: dict[str, tuple[str, Callable[[str], Svg | None]]] = {
     "unit-distance": ("unit-distance-", lambda c: render_unit_distance(c, *ints(c, "unit-distance-"))),
     "binary-code": ("binary-code-", lambda c: render_binary_code(c, *ints(c, "binary-code-"))),
     "covering-code": ("covering-code-", lambda c: render_covering_code(c, *ints(c, "covering-code-"))),
+    "covering-design": ("covering-design-", lambda c: render_covering_design(c, *ints(c, "covering-design-"))),
     "binary-nonoverlapping-code": ("binary-nonoverlapping-code-", lambda c: render_nonoverlapping_code(c, *ints(c, "binary-nonoverlapping-code-"))),
     "zarankiewicz": ("zarankiewicz-", lambda c: render_zarankiewicz(c, *ints(c, "zarankiewicz-"))),
     "hadamard-maxdet": ("hadamard-maxdet-", lambda c: render_hadamard_maxdet(c, *ints(c, "hadamard-maxdet-"))),

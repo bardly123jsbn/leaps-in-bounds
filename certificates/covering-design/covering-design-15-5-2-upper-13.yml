@@ -1,0 +1,24 @@
+constant: covering-design-15-5-2
+bound: upper
+value: 13
+kind: witness
+witness:
+  format: blocks
+  data: |
+    1 2 3 8 11
+    1 4 6 11 15
+    1 4 10 11 12
+    1 5 11 13 14
+    1 7 9 11 15
+    2 4 8 9 13
+    2 5 6 7 10
+    2 5 12 14 15
+    3 4 5 7 14
+    3 6 9 12 14
+    3 8 10 13 15
+    5 8 9 10 14
+    6 7 8 12 13
+submitted_by: daniel-munro
+date: 2026-12-17
+source: la-jolla-covering-repository
+notes: 'The covering from the La Jolla Covering Repository (Zenodo record 24119701, covers.json), where this size goes back to the tables of Gordon, Kuperberg and Patashnik (1995). Copied and checked here by an AI agent, Claude Opus 5.5 (Claude Code).'

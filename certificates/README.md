@@ -724,6 +724,25 @@ witness:
   - '1201'
 ```
 
+### Covering designs: `covering-design-{v}-{k}-{t}`
+
+Formal statements are in [`formal/LeapsInBounds/Statements/CoveringDesign.lean`](../formal/LeapsInBounds/Statements/CoveringDesign.lean). A `(v, k, t)` covering design is a set of `k`-element subsets, called blocks, of `{0, ..., v - 1}` such that every `t`-element subset lies in at least one block.
+
+- `LowerBound v k t m` means `C(v, k, t) >= m`: every such design has at least `m` blocks.
+- `UpperBound v k t m` means `C(v, k, t) <= m`: some such design has at most `m` blocks.
+
+Witnesses can certify upper bounds only. A witness for `C(v, k, t) <= m` uses `format: blocks`: exactly `m` distinct blocks, one per line, each `k` distinct points from `1` to `v` separated by spaces, as in the La Jolla Covering Repository. The checker enumerates the `t`-subsets of each block and checks that they include all `binomial(v, t)` of them, for `v <= 62`. For example, the Fano plane, `C(7, 3, 2) <= 7`:
+
+```
+1 2 3
+1 4 5
+1 6 7
+2 4 6
+2 5 7
+3 4 7
+3 5 6
+```
+
 ### Binary non-overlapping codes: `binary-nonoverlapping-code-{n}`
 
 Formal statements are in [`formal/LeapsInBounds/Statements/NonOverlappingCode.lean`](../formal/LeapsInBounds/Statements/NonOverlappingCode.lean). A binary non-overlapping (or cross-bifix-free) code of length `n` is a set of words in `{0, 1}^n` such that no nonempty proper prefix of a word is a suffix of a word, the same word or another.
