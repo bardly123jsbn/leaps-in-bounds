@@ -10,7 +10,7 @@ witness:
 submitted_by: bardly123jsbn
 date: 2026-12-17
 attestation:
-  by: bardly123jsbn (with computational AI assistance)
+  by: bardly123jsbn
   checker: https://github.com/daniel-munro/leaps-in-bounds/blob/81afe332cc105e059d2e55ff0b5b4f0f1a8c9fe7/scripts/certificates/families/cage.py
   command: python scripts/verify_certificates.py --dry-run cage-5-16-upper-3869736
   notes: >-
