@@ -1,0 +1,14 @@
+constant: cage-6-14
+bound: upper
+value: 2060400
+kind: witness
+witness:
+  format: generator
+  file: cage-6-14-upper-2060400.py
+  output: sparse6
+  output_sha256: "7ebf3074e973799c6fa813677853463a1e8d716eba2892961c1ac68e83f4e450"
+  automorphisms: true
+submitted_by: YusufEfeEser
+date: 2026-12-18
+notes: >-
+  6-regular graph of exact girth 14 on 2060400 vertices constructed via SymDoubleCover(SL2xZm)xK2 (q=101, m=1), improving on the previous world record of 9882516 (Lazebnik-Ustimenko-Woldar 1997) by 7822116 vertices (4.80x smaller). Independently verified via full sparse6 round-trip decode, regularity, connectedness, and exact BFS girth check. After review, the generator was extended to also print automorphisms of the graph (left multiplication by group elements), so that it can be checked here.

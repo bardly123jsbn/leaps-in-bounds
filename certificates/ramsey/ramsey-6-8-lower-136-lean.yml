@@ -1,0 +1,24 @@
+constant: ramsey-6-8
+bound: lower
+value: 136
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.Ramsey68
+  theorem: LeapsInBounds.Proofs.Ramsey68.lower
+submitted_by:
+  github: StartupBros
+  name: Will Mitchell
+date: 2026-12-17
+notes: >-
+  Pure-kernel Lean 4 proof of R(6, 8) >= 136, formally certifying the same explicit 135-vertex
+  (6, 8)-Ramsey graph G_135 as ramsey-6-8-lower-136 (ramsey-6-8-lower-136.g6, SHA-256
+  7cbc0afd632985c906e66601d2729ca18a8b1bce6f025f585ece129dbba13f23; 3,959 red edges, 5,086 blue
+  edges, exact omega = 5 and alpha = 7), improving R(6, 8) >= 135 (cremer-2026b) by +1. Found via
+  AI-assisted C++ combinatorial search (Claude/Gemini) starting from a one-vertex extension of
+  Cremer's 134-vertex graph using breakout tabu descent, locked barrier-dissolving local surgery,
+  and non-resetting diffusive parallel tempering. Formalized with zero symmetry assumptions after
+  an explicit blue-degeneracy vertex relabeling (isomorphic to ramsey-6-8-lower-136.g6, reducing
+  blue Tomita peels from 774,145 to 358,308) using the zero-certificate pure-kernel Tomita
+  color-class branch-and-bound checker checkAuto3 over 3x45-bit unboxed block-aligned masks (M3)
+  with depth-6 binary adjacency lookup trees across 5 shards (Red, B0..B3; Lean 4.36.0, zero
+  sorry, zero native_decide).

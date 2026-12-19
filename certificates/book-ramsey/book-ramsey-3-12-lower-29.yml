@@ -1,0 +1,14 @@
+constant: book-ramsey-3-12
+bound: lower
+value: 29
+kind: witness
+witness:
+  format: graph6
+  data: '[`{SWxqHa_aPO\OxI_KJGgpgGw|HDBAOu@XEhAQBWK``_gyCg?ZAqgcqA]IV?h_M'
+submitted_by: laserbear
+date: 2026-12-18
+notes: >-
+  Found by OpenAI Codex with a GPU tabu search directed by laserbear. The red automorphisms
+  include permutations of four symbols and a simultaneous sign flip on the 24 signed arcs of
+  the complete directed graph on the symbols. There are 24 vertices of red degree 10 and
+  four of degree 9.

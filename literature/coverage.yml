@@ -26,6 +26,7 @@ ramsey:
   - "R(4,8) >= 58 is credited to Fujita's arXiv:1212.1328 v2 (2013-03-16), its first public appearance, eight days before Exoo's paper (submitted 2013-02-17) appeared; DS1 credits Exoo."
   - "R(9,14) <= 89203 appears in DS1 revisions 11 to 13 but contradicts later revisions, and was left out (#65)."
   - "Google Research's improved_bounds repository checked commit by commit (#53); no paper found for its October 2026 bounds (Nagda-Raghavan-Thakurta, arXiv:2603.09172, was last revised 2026-04-21)."
+  - "J. A. Liu's ramsey_records repository (github.com/jamesal1/ramsey_records, 167 records as of commit 5ea9f99, 2026-12-10) was reviewed on 2026-12-18 for the cells tracked here (R(r,s) with r <= 10, s <= 15), each bound dated by the commit that first added its graph. Its witnesses weren't checked, and its other 151 records, for K_k - e cells and for s > 15, are outside the tracked range. Later commits weren't looked at. The ramseygraphs.org site (Beisel), cited in the notes of the R(5,13) >= 241 certificate for earlier bounds, wasn't reviewed."
 
 book-ramsey:
   status: complete

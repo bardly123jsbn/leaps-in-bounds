@@ -1,0 +1,14 @@
+constant: cage-6-13
+bound: upper
+value: 1092624
+kind: witness
+witness:
+  format: generator
+  file: cage-6-13-upper-1092624.py
+  output: sparse6
+  output_sha256: "acf184ec74cb60a323966e8d460413e9b6a84092491725f6e6c393b17c08a462"
+  automorphisms: true
+submitted_by: YusufEfeEser
+date: 2026-12-18
+notes: >-
+  6-regular graph of exact girth 13 on 1092624 vertices constructed via Cayley(SL2xZm) (q=103, m=1), improving on the previous world record of 9882516 (Lazebnik-Ustimenko-Woldar 1997) by 8789892 vertices (9.04x smaller). Independently verified via full sparse6 round-trip decode, regularity, connectedness, and exact BFS girth check. After review, the generator was extended to also print automorphisms of the graph (left multiplication by group elements), so that it can be checked here.

@@ -1,0 +1,14 @@
+constant: book-ramsey-3-13
+bound: lower
+value: 31
+kind: witness
+witness:
+  format: graph6
+  data: ']lSiQafDsMDHTAChtBMGiGol?uaP@SImEaUACNc_pOzKBGPAWkHd`B`ahIsDS?YlbORL@a?`Zg'
+submitted_by: laserbear
+date: 2026-12-18
+notes: >-
+  Starting from the 31-vertex witness for (3,14) that laserbear found on April 10, 2026
+  without AI assistance, OpenAI Codex found a one-edge change and a deletion. In the graph6
+  labeling of that certificate, with indices starting at 0, add the red edge {4,12} and
+  delete vertex 11. The remaining graph is 11-regular.

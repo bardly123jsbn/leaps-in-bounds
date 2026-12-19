@@ -1,0 +1,34 @@
+constant: ramsey-5-13
+bound: lower
+value: 241
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.Ramsey513
+  theorem: LeapsInBounds.Proofs.Ramsey513.lower
+submitted_by:
+  github: StartupBros
+  name: Will Mitchell
+date: 2026-12-18
+notes: >-
+  Zero-dependency pure-kernel Lean 4.36.0 certification of R(5, 13) >= 241, formally
+  proving symmetry, irreflexivity, and forbidden-clique exclusions (omega(G_240) < 5 and
+  alpha(G_240) < 13) for the 240-vertex graph G_240 of ramsey-5-13-lower-241
+  (ramsey-5-13-lower-241.g6, SHA-256
+  e433862d14af2dd95538927ad5180b0e6c1ee44884481f755ce804a027470087; 9,717 red edges, red degree
+  81 on vertices 0..236 and 79 on vertices 237..239; 18,963 blue edges; exact tightness omega =
+  4 and alpha = 12 established separately: standalone Python finds and verifies explicit K_4 and
+  I_12 witnesses, while C99 independently counts 123,240 K_4s and 739,440 independent 12-sets
+  without checking displayed lists or gating PASS on those counts). Prior art: Craig J.
+  Beisel (Dec 3, 2026 note, listed Dec 6, https://www.ramseygraphs.org/pdf/3/R5_13_note.pdf,
+  Definition 1, Theorem 4, Table 1, Sec. 7) already established R(5, 13) >= 241 via Gamma_P
+  (9,720 red edges, graph6+LF SHA-256
+  32a949c68b679c711a48db90b4619f8cba45b1a9b31fbca5bd9ca28e4a045aa7); intermediate public reports
+  also appear in Jamesal1/ramsey_records (K5_K13_n238.md, Dec 2, 2026, >= 239). Our G_240 is
+  Beisel's Gamma_P with the red triangle on {237, 238, 239} deleted (distinct from unchecked
+  5-13-240-1, 9,641 edges), standing +8 vs. the DS1 Rev. 18 / leaps-in-bounds baseline 233
+  (kuznetsov-2016). Formalizes the order-6,162 automorphism subgroup (powT, coset-indexed powR
+  with r in {0, 1, 2} via mulR where R_1 has order 39 and order-3 block/apex action, and powH)
+  directly in pure Lean 4 to reduce K_5-freeness and blue K_13-freeness to 6 red orbits (20
+  nodes) and 8 blue orbits (13,448 nodes, 83,749 peels), checked directly in the Lean 4 kernel
+  by checkAuto4 over 4x60-bit unboxed masks (M4) across 5 shards (Red, B0..B3; Lean 4.36.0, zero
+  sorry, zero native_decide; Will Mitchell, ORCID 0009-0004-3012-3041).

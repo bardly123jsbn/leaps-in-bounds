@@ -1,0 +1,15 @@
+constant: covering-code-5-9-5
+bound: upper
+value: 50
+kind: witness
+witness:
+  format: codewords
+  data: |-
+    000000000
+    013141000
+  linear:
+  - '020322010'
+  - '211242301'
+submitted_by: pinetail-a
+date: '2026-12-18'
+notes: New world record (improving 55 to 50). Found by AI agent (Antigravity) using incremental column-decomposition Matrix Method (2 cosets of a linear [9,2] code over GF(5) with parity-check matrix [I_7 | A]) in 16.11s.

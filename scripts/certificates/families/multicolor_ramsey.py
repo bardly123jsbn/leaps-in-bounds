@@ -1,4 +1,5 @@
-"""Multicolor Ramsey numbers for triangles, R(3; r)."""
+"""Multicolor Ramsey numbers for triangles, R(3; r), and three-color Ramsey
+numbers R(r, s, t)."""
 
 import re
 from typing import Any, Mapping
@@ -6,6 +7,7 @@ from typing import Any, Mapping
 from ..errors import CertificateError
 from .schur import has_monochromatic_sum
 from ..family import Family
+from ..graphs import has_clique
 from ..witness import BASE36, read_coloring, read_symbols
 
 
@@ -61,12 +63,50 @@ def multicolor_ramsey_check_witness(params: Mapping[str, int], bound: str, value
         raise CertificateError("Witness must use format: coloring or format: edge-coloring")
 
 
+def three_color_ramsey_lean_statement(params: Mapping[str, int], bound: str, value: int) -> tuple[str, list[int]]:
+    name = "LowerBound" if bound == "lower" else "UpperBound"
+    return f"LeapsInBounds.ThreeColorRamsey.{name}", [params['r'], params['s'], params['t'], value]
+
+
+def three_color_ramsey_check_witness(params: Mapping[str, int], bound: str, value: int, cert: Mapping[str, Any]) -> None:
+    """R(r, s, t) >= value is witnessed by a coloring of the edges of
+    K_{value - 1} with colors 0, 1 and 2, given edge by edge (format:
+    edge-coloring), with no K_r in color 0, no K_s in color 1 and no K_t in
+    color 2."""
+    if cert["witness"].get("format") != "edge-coloring":
+        raise CertificateError("Witness must use format: edge-coloring")
+    colors = read_symbols(cert, "012", "Edge coloring")
+    n = value - 1
+    if len(colors) != n * (n - 1) // 2:
+        raise CertificateError(
+            f"Edge coloring has {len(colors)} edges, but R(r,s,t) >= {value} needs the {n * (n - 1) // 2} edges of K_{n}"
+        )
+    adj = {color: [0] * n for color in "012"}
+    i = 0
+    for u in range(n):
+        for v in range(u + 1, n):
+            graph = adj[colors[i]]
+            graph[u] |= 1 << v
+            graph[v] |= 1 << u
+            i += 1
+    for color, size in zip("012", (params["r"], params["s"], params["t"])):
+        if has_clique(adj[color], size):
+            raise CertificateError(f"Edge coloring has a K_{size} in color {color}")
+
+
 FAMILIES = {
     "multicolor-ramsey-triangle": Family(
         id_pattern=re.compile(r"multicolor-ramsey-triangle-(?P<k>\d+)"),
         lean_module="LeapsInBounds.Statements.MulticolorRamsey",
         lean_statement=multicolor_ramsey_lean_statement,
         check_witness=multicolor_ramsey_check_witness,
+        witness_bound="lower",
+    ),
+    "three-color-ramsey": Family(
+        id_pattern=re.compile(r"three-color-ramsey-(?P<r>\d+)-(?P<s>\d+)-(?P<t>\d+)"),
+        lean_module="LeapsInBounds.Statements.ThreeColorRamsey",
+        lean_statement=three_color_ramsey_lean_statement,
+        check_witness=three_color_ramsey_check_witness,
         witness_bound="lower",
     ),
 }

@@ -1,0 +1,14 @@
+constant: cage-4-16
+bound: upper
+value: 48720
+kind: witness
+witness:
+  format: generator
+  file: cage-4-16-upper-48720.py
+  output: sparse6
+  output_sha256: "bb6e0c369c0e4581fb0b082cb9995c6ad7af035d19ffbb13aae3dba3fbf283f2"
+  automorphisms: true
+submitted_by: YusufEfeEser
+date: 2026-12-18
+notes: >-
+  4-regular graph of exact girth 16 on 48720 vertices constructed via BiCay(SL(2,p)) (q=29, m=1), improving on the previous world record of 79464 (PGL(2,43) Dec 2026) by 30744 vertices (1.63x smaller). Independently verified via full sparse6 round-trip decode, regularity, connectedness, and exact BFS girth check. After review, the generator was extended to also print automorphisms of the graph (left multiplication by group elements), so that it can be checked here.

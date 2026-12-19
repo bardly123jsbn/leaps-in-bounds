@@ -3,6 +3,9 @@
 Hashimoto 2026 (doi:10.5281/zenodo.24858352). The code is that of the generators
 cage-7-11-upper-31456 and cage-10-10-upper-132858 (by ramuza0113-sketch), with
 more field orders and the base graphs and splices as functions.
+
+After the sparse6 line, each further line is an automorphism of the graph
+(see splice_automorphisms), in the automorphism format of the cage checker.
 """
 import itertools
 import sys
@@ -172,9 +175,9 @@ def encode_sparse6_general(n, edges_by_v):
     return bytes(output)
 
 
-def incidence_graph(order):
+def incidence_graph(order, hexagon=None):
     """Point-line incidence graph of H(order): points 0..m-1, then lines."""
-    points, lines, pt_lines, _ = build_hexagon(order)
+    points, lines, pt_lines, _ = hexagon or build_hexagon(order)
     m = len(points)
     adj = [[] for _ in range(m + len(lines))]
     for x in range(m):
@@ -253,8 +256,79 @@ def double_matching(adj):
              + [(B_all[2*i], B_all[2*i+1]) for i in range(len(B_all) // 2)])
     return _rebuild(adj, (u0, v0), pairs)
 
+def splice_automorphisms(order, hexagon, matrices, removed):
+    """Automorphisms of a splice of the incidence graph of H(order), each
+    given as the vertex each vertex maps to, for the automorphism format of
+    the cage checker. Each matrix acts on the points of the quadric, and so
+    on the incidence graph (points 0 to m - 1, then the lines), and must fix
+    every neighbour of the removed point and line. The splice only removes
+    those two and joins some of their neighbours, so the matrix then maps
+    the spliced graph onto itself, with the remaining vertices renumbered in
+    order as in _rebuild."""
+    import numpy as np
+    points, lines, _, _ = hexagon
+    add, mul, _, inverse = (np.array(table) for table in field_tables(order))
+    P = np.array(points)
+    L = np.array(lines)
+    m = len(P)
+    weights = order ** np.arange(6, -1, -1)
+    codes = P @ weights
+    by_code = np.argsort(codes)
+    line_keys = L[:, 0] * m + L[:, 1]
+    by_key = np.argsort(line_keys)
+    keep = np.setdiff1d(np.arange(m + len(L)), removed)
+    new_id = np.full(m + len(L), -1)
+    new_id[keep] = np.arange(len(keep))
+    for matrix in matrices:
+        image = np.zeros_like(P)
+        for i in range(7):
+            for j in range(7):
+                image[:, i] = add[image[:, i], mul[matrix[i][j], P[:, j]]]
+        pivots = image[np.arange(m), (image != 0).argmax(axis=1)]
+        image = mul[inverse[pivots][:, None], image]
+        found = np.searchsorted(codes, image @ weights, sorter=by_code)
+        point_image = by_code[np.minimum(found, m - 1)]
+        assert (codes[point_image] == image @ weights).all()
+        ends = np.sort(point_image[L], axis=1)
+        keys = ends[:, 0] * m + ends[:, 1]
+        found = np.searchsorted(line_keys, keys, sorter=by_key)
+        line_image = by_key[np.minimum(found, len(L) - 1)]
+        assert (line_keys[line_image] == keys).all()
+        base = np.concatenate([point_image, m + line_image])
+        assert (base[removed] == removed).all()
+        yield new_id[base[keep]].tolist()
+
+
+# Elements of G_2(16), as matrices acting on the points (a, b, c, d, e, f, g)
+# of the quadric, in the field numbering of field_tables, that fix every line
+# through the removed point and every point on the removed line. They are
+# the root elements x_r(1) and x_r(t) of G_2(16), for the four positive roots
+# r = a + b, 2a + b, 3a + b and 3a + 2b that are not simple, conjugated from
+# the flag fixed by the upper triangular Borel subgroup to the removed flag
+# (see notes/cage.md). The checker checks that they are automorphisms, so how
+# they were found needn't be trusted.
+AUTOMORPHISMS = [
+    [[1, 0, 0, 0, 1, 1, 0], [0, 0, 1, 0, 1, 1, 0], [0, 1, 0, 0, 1, 1, 0], [0, 1, 1, 1, 0, 0, 0], [0, 1, 1, 1, 0, 1, 1], [0, 1, 1, 1, 1, 0, 1], [0, 1, 1, 0, 0, 0, 1]],
+    [[1, 0, 0, 0, 2, 2, 0], [0, 5, 4, 0, 4, 4, 0], [0, 4, 5, 0, 4, 4, 0], [0, 2, 2, 1, 0, 0, 0], [0, 4, 4, 2, 5, 4, 2], [0, 4, 4, 2, 4, 5, 2], [0, 2, 2, 0, 0, 0, 1]],
+    [[1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 1], [0, 0, 1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0]],
+    [[1, 0, 0, 6, 0, 0, 6], [0, 3, 0, 0, 0, 2, 0], [0, 0, 3, 0, 2, 0, 0], [0, 0, 0, 5, 0, 0, 4], [0, 0, 2, 0, 3, 0, 0], [0, 2, 0, 0, 0, 3, 0], [0, 0, 0, 4, 0, 0, 5]],
+    [[1, 1, 0, 0, 0, 1, 0], [0, 1, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 1], [0, 1, 0, 1, 0, 1, 0], [0, 0, 0, 1, 1, 0, 1], [0, 0, 0, 0, 0, 1, 0], [0, 1, 0, 0, 0, 1, 1]],
+    [[1, 2, 0, 0, 0, 2, 0], [0, 1, 0, 0, 0, 0, 0], [0, 0, 1, 2, 0, 0, 2], [0, 2, 0, 1, 0, 2, 0], [0, 0, 0, 2, 1, 0, 2], [0, 0, 0, 0, 0, 1, 0], [0, 2, 0, 0, 0, 2, 1]],
+    [[1, 1, 1, 0, 1, 1, 0], [0, 1, 0, 1, 0, 0, 1], [0, 0, 1, 1, 0, 0, 1], [0, 1, 1, 1, 1, 1, 0], [0, 0, 0, 1, 1, 0, 1], [0, 0, 0, 1, 0, 1, 1], [0, 1, 1, 0, 1, 1, 1]],
+    [[1, 2, 2, 0, 2, 2, 0], [0, 1, 0, 2, 0, 0, 2], [0, 0, 1, 2, 0, 0, 2], [0, 2, 2, 1, 2, 2, 0], [0, 0, 0, 2, 1, 0, 2], [0, 0, 0, 2, 0, 1, 2], [0, 2, 2, 0, 2, 2, 1]],
+]
+
 if __name__ == "__main__":
-    adj = double_matching(incidence_graph(16))
+    hexagon = build_hexagon(16)
+    base = incidence_graph(16, hexagon)
+    adj = double_matching(base)
     assert len(adj) == 2236960
     assert all(len(r) == 17 for r in adj)
     sys.stdout.buffer.write(encode_sparse6_general(len(adj), adj))
+    # The point and line that double_matching removes
+    cycle = find_12_cycle(base)
+    others = [z for z in base[cycle[0]] if z not in (cycle[1], cycle[-1])]
+    removed = [cycle[0], others[0]]
+    assert removed == [0, 1118483]
+    for image in splice_automorphisms(16, hexagon, AUTOMORPHISMS, removed):
+        sys.stdout.write(" ".join(map(str, image)) + "\n")

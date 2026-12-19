@@ -1,0 +1,14 @@
+constant: cage-5-16
+bound: upper
+value: 2885568
+kind: witness
+witness:
+  format: generator
+  file: cage-5-16-upper-2885568.py
+  output: sparse6
+  output_sha256: "5c9d67da5bff31113149c649443b9645cd03ebc9f7432238ee1f4a7c8e0a2883"
+  automorphisms: true
+submitted_by: YusufEfeEser
+date: 2026-12-18
+notes: >-
+  5-regular graph of exact girth 16 on 2885568 vertices constructed via BiCay(SL(2,p)) (q=113, m=1), improving on the previous record of 3869736 (bipartite Cayley graph of PGL(2,157), cage-5-16-upper-3869736) by 984168 vertices. Independently verified via full sparse6 round-trip decode, regularity, connectedness, and exact BFS girth check. After review, the generator was extended to also print automorphisms of the graph (left multiplication by group elements), so that it can be checked here.

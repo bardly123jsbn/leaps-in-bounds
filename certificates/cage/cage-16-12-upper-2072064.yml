@@ -6,17 +6,10 @@ witness:
   format: generator
   file: cage-16-12-upper-2072064.py
   output: sparse6
-  output_sha256: "c1381811cbb1447d1beb06e1a60ae192caae6d630894e4526d586ed427eb112f"
+  output_sha256: "9aeeb71a88e2ea2464a0df7d2d7f940580678044395bb1f30677f04e24690ae2"
+  automorphisms: true
 submitted_by: himin397
 date: 2026-12-10
 source: hashimoto-2026-cages
-attestation:
-  by: himin397
-  checker: https://github.com/daniel-munro/leaps-in-bounds/blob/ea1944653ddf4e8dc3ef5de1b108cb9c32f08752/scripts/certificates/families/cage.py
-  command: python scripts/verify_certificates.py --dry-run cage-16-12-upper-2072064
-  notes: >-
-    The family's own checker, at the commit linked, ran the generator and passed its output in 8.4 hours
-    on a laptop (30193 s, with other checks running at the same time), which is over the time allowed for
-    checking here.
 notes: >-
-  A 16-regular graph of girth 12 on 2072064 vertices: the 16-regular induced subgraph H_1(16) of the incidence graph of the split Cayley hexagon H(16) (Hashimoto's Theorem 3.1): delete the lines meeting the conic-cone 4-space S = {e = 0, f = a} and the points on no other line, and the points of the hyperplane a + c + f = 0 and the lines inside it (lambda = 1 = gamma(gamma - 1) for gamma = t^2 + t; every gamma(gamma - 1) with gamma other than 0 and 1, here 1 to 7 in the generator's numbering of GF(16) = GF(2)[t]/(t^4 + t + 1), gives a 16-regular graph of this order, and the other values of lambda give larger 16-regular graphs), leaving 2(16^5 - 3 * 16^3 - 16^2) = 2072064 vertices. The generator is the code of ramuza0113-sketch's generators cage-7-12-upper-31458, cage-7-11-upper-31456, cage-8-10-upper-39214 and cage-10-10-upper-132858, with GF(16) = GF(2)[t]/(t^4 + t + 1) added to the field table and the base graphs and splices as functions; with q = 7 and 9 these functions give the outputs of those four certificates exactly. Built and checked by Claude Opus 5.5, an AI agent.
+  A 16-regular graph of girth 12 on 2072064 vertices: the 16-regular induced subgraph H_1(16) of the incidence graph of the split Cayley hexagon H(16) (Hashimoto's Theorem 3.1): delete the lines meeting the conic-cone 4-space S = {e = 0, f = a} and the points on no other line, and the points of the hyperplane a + c + f = 0 and the lines inside it (lambda = 1 = gamma(gamma - 1) for gamma = t^2 + t; every gamma(gamma - 1) with gamma other than 0 and 1, here 1 to 7 in the generator's numbering of GF(16) = GF(2)[t]/(t^4 + t + 1), gives a 16-regular graph of this order, and the other values of lambda give larger 16-regular graphs), leaving 2(16^5 - 3 * 16^3 - 16^2) = 2072064 vertices. The generator is the code of ramuza0113-sketch's generators cage-7-12-upper-31458, cage-7-11-upper-31456, cage-8-10-upper-39214 and cage-10-10-upper-132858, with GF(16) = GF(2)[t]/(t^4 + t + 1) added to the field table and the base graphs and splices as functions; with q = 7 and 9 these functions give the outputs of those four certificates exactly. Built and checked by Claude Opus 5.5, an AI agent. After the sparse6 line, the generator prints four automorphisms, collineations of H(16) that keep S and the hyperplane (a torus element and two root elements of G_2(16), and the Frobenius map), which generate a group of order 1920 and give the checker 1156 orbits to search from (added by Claude Opus 5.5).

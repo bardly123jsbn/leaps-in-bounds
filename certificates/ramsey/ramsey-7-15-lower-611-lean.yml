@@ -1,0 +1,42 @@
+constant: ramsey-7-15
+bound: lower
+value: 611
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.Ramsey715
+  theorem: LeapsInBounds.Proofs.Ramsey715.lower
+submitted_by:
+  github: StartupBros
+  name: Will Mitchell
+date: 2026-12-18
+notes: >-
+  Pure-kernel Lean 4.36.0 proof of R(7, 15) >= 611 (LeapsInBounds.Ramsey.LowerBound 7 15 611),
+  formally proving symmetry, irreflexivity, and forbidden-clique exclusions (omega(G_610) < 7
+  and alpha(G_610) < 15) for the explicit 244-regular 610-vertex algebraic graph G_610 on
+  (Z_5 x F_121) U {infty_0, ..., infty_4}, where F_121 = F_11[X]/(X^2 + X + 7), alpha = X is a
+  primitive root, and chi_5(alpha^e) = e mod 5 is the quintic coset character (74,420 red edges,
+  111,325 blue edges; graph6 witness ramsey-7-15-lower-611.g6, 30,963 bytes, SHA-256
+  54db12cbc2ca3dde7df7d97b820c879d0bf21465439e09932cf15451006abf19). Exact tightness (omega = 6
+  via K_6 = {0, 523, 577, 593, 598, 609} and alpha = 14 via blue K_14 = {0, 71, 124, 141, 167,
+  205, 509, 546, 552, 564, 572, 601, 603, 607}) is established separately by standalone Python 3
+  and zero-symmetry all-610 C99+POSIX Tomita-MCS checkers. Prior art and baselines (checked Dec
+  17, 2026): improves by +10 over the cited Jamesal1/ramsey_records witness (K7_K15_n600.md,
+  Dec 6, 2026, 601), by +22 over both leaps-in-bounds at commit d3ceee3f
+  (ramsey-7-15-lower-589, Shlok Bendkule, Dec 4, 2026, 589) and Radziszowski DS1 Rev. 18 (Apr
+  24, 2026, blank (7, 15) lower-bound cell with 589 implied via item 2.3.i [XXER] from Table Ia
+  R(4, 14) >= 148 [Nagda-Raghavan-Thakurta 2026]), and by +254 over ramseygraphs.org/cell/7/15
+  (357, from 6-14-356-1). How found: sweeping prime-power twisted Frobenius k-block cyclotomic
+  spaces over F_{p^2} (p = 11, k = 5) via CaDiCaL 1.9.5 CEGAR-SAT located three 605-vertex
+  (7, 15)-Ramsey base graphs, of which the t = 2 twist admitted a 5-apex red-C_5 extension
+  reaching n = 610 and uniform 244-regularity. Formalizes five full-610-vertex automorphism
+  families (transT, powR, powH, frob, swapBase) corresponding to T_1 (order 11), T_alpha
+  (order 11), R_1 (order 40, induced block/apex shift order 5), H_1 (order 24), and Frob
+  (x -> x^11, order 2), generating a verified subgroup of order |Aut| >= 29,040. Combined with
+  5-block pigeonhole (two-apex split anchoring block 3 with 7 second representatives 365, 366,
+  367, 484, 485, 486, 488 in blocks 3 & 4; pure-base applying H o T o R with powR (5 - b) over
+  exponents 0..5), this reduces red K_7 and blue K_15 exclusion to 52 subcases across 11 shards
+  (Red, BlueA0..1, BlueB0..7; 110 obligations = 30 direct + 80 chunked, 131,895 peels) checked
+  directly in the Lean 4.36.0 kernel by checkAuto10 over 10x61-bit unboxed masks (M10). All 20
+  helper/shard modules import zero Mathlib; only top-level Ramsey715.lean bridges via
+  LeapsInBounds.Proofs.RamseyTwin.CertCore. Zero sorry, zero native_decide (Will Mitchell,
+  ORCID 0009-0004-3012-3041).

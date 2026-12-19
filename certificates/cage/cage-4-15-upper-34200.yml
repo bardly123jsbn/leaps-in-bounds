@@ -1,0 +1,14 @@
+constant: cage-4-15
+bound: upper
+value: 34200
+kind: witness
+witness:
+  format: generator
+  file: cage-4-15-upper-34200.py
+  output: sparse6
+  output_sha256: "fcb4c457ff0344aa3d2a2e49bd852c3b1f78cab0f12f0533449914a148e7b796"
+  automorphisms: true
+submitted_by: YusufEfeEser
+date: 2026-12-18
+notes: >-
+  4-regular graph of exact girth 15 on 34200 vertices constructed via Cayley(SL2xZm) (q=19, m=5), improving on the previous world record of 51888 (PSL(2,47)) by 17688 vertices (1.52x smaller). Independently verified via full sparse6 round-trip decode, regularity, connectedness, and exact BFS girth check. After review, the generator was extended to also print automorphisms of the graph (left multiplication by group elements), so that it can be checked here.

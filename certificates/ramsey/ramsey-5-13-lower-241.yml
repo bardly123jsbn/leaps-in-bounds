@@ -1,0 +1,34 @@
+constant: ramsey-5-13
+bound: lower
+value: 241
+kind: witness
+witness:
+  format: graph6
+  file: ramsey-5-13-lower-241.g6
+submitted_by:
+  github: StartupBros
+  name: Will Mitchell
+date: 2026-12-18
+notes: >-
+  An explicit 240-vertex (5, 13)-Ramsey graph G_240 (9,717 red edges, red degree 81 on vertices
+  0..236 and 79 on vertices 237..239; 18,963 blue edges; automorphism subgroup of order 6,162,
+  |Aut(G_240)| >= 6,162; exact omega = 4 and alpha = 12 established separately: standalone
+  Python finds and verifies explicit K_4 and I_12 witnesses, while C99 independently counts
+  123,240 red K_4 cliques and 739,440 independent 12-sets without checking displayed lists or
+  gating PASS on those counts; SHA-256
+  e433862d14af2dd95538927ad5180b0e6c1ee44884481f755ce804a027470087). Prior art: Craig J. Beisel
+  (Dec 3, 2026 note, listed Dec 6, https://www.ramseygraphs.org/pdf/3/R5_13_note.pdf, Definition
+  1, Theorem 4, Table 1, Sec. 7) already established R(5, 13) >= 241 via the 240-vertex graph
+  Gamma_P (9,720 red edges, graph6+LF SHA-256
+  32a949c68b679c711a48db90b4619f8cba45b1a9b31fbca5bd9ca28e4a045aa7); intermediate public reports
+  also appear in Jamesal1/ramsey_records (K5_K13_n238.md, Dec 2, 2026, >= 239) and
+  ramseygraphs.org/cell/5/13 (5-13-237-1, >= 238). Our G_240 is precisely Beisel's Gamma_P with
+  the red triangle on {237, 238, 239} deleted (and is distinct from the unchecked 9,641-edge
+  5-13-240-1 row Gamma_{01,02}), contributing +8 vs. the DS1 Rev. 18 / leaps-in-bounds baseline
+  233 (kuznetsov-2016) and +3 vs. verified 5-13-237-1 (238), alongside a zero-dependency
+  pure-kernel Lean 4.36.0 certification (ramsey-5-13-lower-241-lean). Closed-form algebraic
+  construction on Z_3 x F_79 plus 3 mutually blue block-uniform apexes: base vertices u = 79*a +
+  x and v = 79*b + y (a, b in Z_3; x, y in F_79) are red-adjacent iff (a != b and x = y) or (x
+  != y and coset79((y - x) mod 79) = (a + b) mod 3), where coset79(3^e mod 79) = e mod 3 is the
+  cubic residue character on F_79^*; each apex 237 + a is red-adjacent to block a and mutually
+  blue to the other apexes (Will Mitchell, ORCID 0009-0004-3012-3041).

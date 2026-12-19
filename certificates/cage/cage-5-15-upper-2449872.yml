@@ -1,0 +1,14 @@
+constant: cage-5-15
+bound: upper
+value: 2449872
+kind: witness
+witness:
+  format: generator
+  file: cage-5-15-upper-2449872.py
+  output: sparse6
+  output_sha256: "1d512ae9620c0a830abc4b606c9766b06fef9c305f78f582396c66d1f618a307"
+  automorphisms: true
+submitted_by: YusufEfeEser
+date: 2026-12-18
+notes: >-
+  5-regular graph of exact girth 15 on 2449872 vertices constructed via Semidirect(SL2_Z2) (q=107, m=1), improving on the previous world record of 3906250 (Lazebnik-Ustimenko-Woldar 1997) by 1456378 vertices (1.59x smaller). Independently verified via full sparse6 round-trip decode, regularity, connectedness, and exact BFS girth check. After review, the generator was extended to also print automorphisms of the graph (left multiplication by group elements), so that it can be checked here.

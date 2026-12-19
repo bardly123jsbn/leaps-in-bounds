@@ -3,6 +3,9 @@
 Hashimoto 2026 (doi:10.5281/zenodo.24858352). The code is that of the generators
 cage-7-11-upper-31456 and cage-10-10-upper-132858 (by ramuza0113-sketch), with
 more field orders and the base graphs and splices as functions.
+
+After the sparse6 line, each further line is an automorphism of the graph
+(see h1_automorphisms), in the automorphism format of the cage checker.
 """
 import itertools
 import sys
@@ -183,11 +186,11 @@ def incidence_graph(order):
             adj[m + l].append(x)
     return [sorted(r) for r in adj]
 
-def h1_graph(order, lam):
+def h1_graph(order, lam, hexagon=None):
     """Hashimoto's H_1(q): remove the points and lines of the conic-cone 4-space
     S = {e = 0, f = a} (lines meeting S, points on no other line) and of the
     hyperplane a + c + lam f = 0 (its points, lines inside it)."""
-    points, lines, pt_lines, dot = build_hexagon(order)
+    points, lines, pt_lines, dot = hexagon or build_hexagon(order)
     S = {i for i, p in enumerate(points) if p[4] == 0 and p[5] == p[0]}
     L1 = {lid for lid, lp in enumerate(lines) if any(p in S for p in lp)}
     P1 = {x for x in range(len(points)) if all(lid in L1 for lid in pt_lines[x])}
@@ -204,7 +207,7 @@ def h1_graph(order, lam):
             if l in lm:
                 adj[pm[x]].append(lm[l])
                 adj[lm[l]].append(pm[x])
-    return [sorted(r) for r in adj]
+    return [sorted(r) for r in adj], sP, sL
 
 def _rebuild(adj, removed, pairs):
     keep = [w for w in range(len(adj)) if w not in removed]
@@ -253,8 +256,51 @@ def double_matching(adj):
              + [(B_all[2*i], B_all[2*i+1]) for i in range(len(B_all) // 2)])
     return _rebuild(adj, (u0, v0), pairs)
 
+def h1_automorphisms(order, hexagon, kept_points, kept_lines):
+    """Automorphisms of H_1(16), each given as the vertex each vertex maps to,
+    for the automorphism format of the cage checker. Each is a collineation
+    of H(16) that maps the deleted points and lines (the cone S: e = 0, f = a,
+    and the hyperplane a + c + f = 0) onto themselves, so it maps the
+    remaining points and lines onto themselves too. In characteristic 2,
+    where adding is the same as subtracting, they are the torus element
+    (b, c, d) -> (b/t, c, t d), (e, f, g) -> (t e, f, g/t), for t a generator
+    of GF(16)*, the root elements b -> b + d, g -> g + e, and a -> a + c,
+    b -> b + g, d -> d + e, f -> f + c of G_2(16) (found as the elements of
+    root groups of the diagonal torus that keep S and the hyperplane), and
+    the Frobenius map, squaring every coordinate. The group they generate
+    has order 1920."""
+    assert order == 16
+    points, lines, _, _ = hexagon
+    add, mul, negative, inverse = field_tables(order)
+    t, s = 2, inverse[2]
+    generators = [
+        lambda a, b, c, d, e, f, g: (a, mul[s][b], c, mul[t][d], mul[t][e], f, mul[s][g]),
+        lambda a, b, c, d, e, f, g: (a, add[b][d], c, d, e, f, add[e][g]),
+        lambda a, b, c, d, e, f, g: (add[a][c], add[b][g], c, add[d][e], e, add[c][f], g),
+        lambda *x: tuple(mul[y][y] for y in x),
+    ]
+    point_id = {p: i for i, p in enumerate(points)}
+    line_id = {(line[0], line[1]): i for i, line in enumerate(lines)}
+    vertex = {("point", x): i for i, x in enumerate(kept_points)}
+    vertex |= {("line", l): len(kept_points) + i for i, l in enumerate(kept_lines)}
+    for generator in generators:
+        point_image = []
+        for point in points:
+            mapped = generator(*point)
+            scale = mul[inverse[next(x for x in mapped if x)]]
+            point_image.append(point_id[tuple(scale[x] for x in mapped)])
+        image = [vertex["point", point_image[x]] for x in kept_points]
+        for l in kept_lines:
+            first, second = sorted(point_image[p] for p in lines[l])[:2]
+            image.append(vertex["line", line_id[first, second]])
+        yield image
+
+
 if __name__ == "__main__":
-    adj = h1_graph(16, 1)
+    hexagon = build_hexagon(16)
+    adj, kept_points, kept_lines = h1_graph(16, 1, hexagon)
     assert len(adj) == 2072064
     assert all(len(r) == 16 for r in adj)
     sys.stdout.buffer.write(encode_sparse6_general(len(adj), adj))
+    for image in h1_automorphisms(16, hexagon, kept_points, kept_lines):
+        sys.stdout.write(" ".join(map(str, image)) + "\n")

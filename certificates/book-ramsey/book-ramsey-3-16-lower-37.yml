@@ -1,0 +1,16 @@
+constant: book-ramsey-3-16
+bound: lower
+value: 37
+kind: witness
+witness:
+  format: graph6
+  data: 'clh\IsRaQWCo?qAP`cGKdd?rA@bA@`oCaGeAPKOPCpOAHa_oHgQWKU@eBScK_YcdOPI^Gg_[{OgcL{CCQFy?DSNAdAiBoUd@|Sg?IFil??'
+submitted_by: laserbear
+date: 2026-12-18
+notes: >-
+  OpenAI Codex found this 36-vertex coloring by a GPU tabu search on edge orbits directed by
+  laserbear, after laserbear had found a 35-vertex witness in April 2026 without AI
+  assistance. Use the flags (p,L) of AG(2,3). Color two flags (p,L),(q,M) red when exactly
+  one of q in L and p in M holds. A subsequent isomorphism check identified the same graph
+  in the Royle and Holt vertex-transitive census (2020, DOI 10.5281/zenodo.4010122, order
+  36, degree 12, record 9296).

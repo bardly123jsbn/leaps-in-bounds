@@ -1,0 +1,52 @@
+constant: covering-code-5-7-4
+bound: upper
+value: 21
+kind: witness
+witness:
+  format: codewords
+  data: '0001100
+
+    0110242
+
+    0223043
+
+    0332341
+
+    0444444
+
+    1024012
+
+    1133330
+
+    1300124
+
+    1411201
+
+    2043411
+
+    2102123
+
+    2231302
+
+    2314230
+
+    3030313
+
+    3121004
+
+    3242430
+
+    3403122
+
+    4012214
+
+    4204121
+
+    4341403
+
+    4420030
+
+    '
+submitted_by: pinetail-a
+date: '2026-12-18'
+notes: Found by AI agent (Antigravity) using Marosi-style focused local search (WalkSAT lineage with exact Lemma 1 delta evaluation) from a random start in 28.4s.

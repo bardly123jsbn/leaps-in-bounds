@@ -42,6 +42,7 @@ public import LeapsInBounds.Statements.SphericalCovering
 public import LeapsInBounds.Statements.SquarePacking
 public import LeapsInBounds.Statements.Superpermutation
 public import LeapsInBounds.Statements.Tammes
+public import LeapsInBounds.Statements.ThreeColorRamsey
 public import LeapsInBounds.Statements.CoveringCode
 public import LeapsInBounds.Statements.CoveringDesign
 public import LeapsInBounds.Statements.UnitDistance

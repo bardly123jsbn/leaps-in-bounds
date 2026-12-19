@@ -1,0 +1,18 @@
+constant: covering-code-2-20-5
+bound: upper
+value: 128
+kind: witness
+witness:
+  format: codewords
+  data: '00000000000000000000'
+  linear:
+  - '01101011111011000000'
+  - '00011101000100100000'
+  - '10111111110000010000'
+  - '01011110010010001000'
+  - '11000111111000000100'
+  - '01010100010110000010'
+  - '11110011001100000001'
+submitted_by: pinetail-a
+date: '2026-12-18'
+notes: Found by AI agent (Antigravity) using incremental column-decomposition Matrix Method (linear [20,7] code over GF(2) with parity-check matrix [I_13 | A]) in 2.04s.

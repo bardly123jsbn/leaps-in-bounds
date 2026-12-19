@@ -1,0 +1,15 @@
+constant: ramsey-5-12
+bound: lower
+value: 225
+kind: witness
+witness:
+  format: graph6
+  file: ramsey-5-12-lower-225.g6
+submitted_by: daniel-munro
+date: 2026-12-18
+source: liu-2026-ramsey-records-5-12-225
+notes: >-
+  The graph file graphs/K5_K12_n224.g6 from J. A. Liu's ramsey_records repository (github.com/jamesal1/ramsey_records,
+  commit d87f62a), copied unchanged under its Apache-2.0 licence. It is a graph on 224 vertices with no
+  K_5 and no independent set of size 12. How Liu found it: Cayley graph on Z16 × Z2 × Z7 (multiplier orbits). Liu's repository says Claude
+  (Anthropic) generated the code for the searches. Added here by the maintainer for the source's author.

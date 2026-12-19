@@ -1,4 +1,10 @@
-"""Generate the (5, 16)-Cayley graph of order 3869736 over PGL(2, 157)."""
+"""Generate the (5, 16)-Cayley graph of order 3869736 over PGL(2, 157).
+
+The graph joins x to x*s for the generators s, so left multiplication by any
+element h of the group, x -> h*x, is an automorphism. After the sparse6 line,
+one line for each of two such elements, of order 157 and 2, gives the vertex
+that each vertex maps to (the automorphism format of the cage checker).
+"""
 from array import array
 import sys
 
@@ -125,6 +131,41 @@ def main():
         output.append(63 + (buf << pad) + (1 << pad) - 1)
     output.append(10)
     sys.stdout.buffer.write(output)
+
+    # Automorphisms: left multiplication by h, for h = [[1, 1], [0, 1]] and
+    # [[0, 1], [1, 0]], vertex by vertex in the order numbered above
+    for ha, hb, hc, hd in [(1, 1, 0, 1), (0, 1, 1, 0)]:
+        images = array("i", [0]) * n
+        v = 0
+        for a, b, c, d in elements():
+            na = (ha * a + hb * c) % p
+            nb = (ha * b + hb * d) % p
+            nc = (hc * a + hd * c) % p
+            nd = (hc * b + hd * d) % p
+            if na:
+                ia = inv_p[na]
+                code = ((nb * ia) % p) * p2 + ((nc * ia) % p) * p + ((nd * ia) % p)
+            else:
+                ib = inv_p[nb]
+                code = p3 + ((nc * ib) % p) * p + ((nd * ib) % p)
+            images[v] = code_to_id[code]
+            v += 1
+        sys.stdout.write(" ".join(map(str, images)) + "\n")
+
+
+def elements():
+    """The elements of PGL(2, 157) as (a, b, c, d), in the order of their
+    vertex numbers: (1, b, c, d) with d != b*c, then (0, 1, c, d) with c != 0."""
+    p = 157
+    for b in range(p):
+        for c in range(p):
+            bc = (b * c) % p
+            for d in range(p):
+                if d != bc:
+                    yield 1, b, c, d
+    for c in range(1, p):
+        for d in range(p):
+            yield 0, 1, c, d
 
 
 if __name__ == "__main__":

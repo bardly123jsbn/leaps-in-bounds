@@ -1,0 +1,17 @@
+constant: book-ramsey-3-17
+bound: upper
+value: 38
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.BookRamseyB3.Upper38
+  theorem: LeapsInBounds.Proofs.BookRamseyB3.At38.upper17
+submitted_by: laserbear
+date: 2026-12-18
+notes: >-
+  Combine a cubic positive semidefinite kernel, a four-walk count and triangle charges. A
+  saturated triangle of degrees 13,13,13 would force a cycle of length at most 13, excluded
+  by local adjacency words. Three integer certificates cover all even total degrees. The
+  matching lower bound is the public 37-vertex construction submitted by iFrav in #553. The
+  proof was found and formalized by OpenAI Codex under the direction of laserbear. It uses
+  the BookRamseyWeighted and BookRamseyGen libraries, building on the methods of tre1d
+  (#213, #220, #223) and HITESH4577 (#129).

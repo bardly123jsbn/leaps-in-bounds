@@ -1,0 +1,16 @@
+constant: book-ramsey-3-20
+bound: upper
+value: 44
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.BookRamseyB3.Upper44
+  theorem: LeapsInBounds.Proofs.BookRamseyB3.Series.upper20
+submitted_by: laserbear
+date: 2026-12-18
+notes: >-
+  For order 44, the sum of degrees on an ordinary red triangle with two pages on each edge
+  is at most 42. Use a cubic positive semidefinite kernel and transfer edge charges to
+  triangles. Two integer certificates cover all even total degrees, split at 664. The proof
+  was found and formalized by OpenAI Codex under the direction of laserbear. It uses the
+  BookRamseyWeighted and BookRamseyGen libraries, building on the methods of tre1d (#213,
+  #220, #223) and HITESH4577 (#129).

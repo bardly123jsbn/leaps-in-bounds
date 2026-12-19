@@ -1,0 +1,15 @@
+constant: ramsey-4-14
+bound: lower
+value: 151
+kind: witness
+witness:
+  format: graph6
+  file: ramsey-4-14-lower-151.g6
+submitted_by: daniel-munro
+date: 2026-12-18
+source: liu-2026-ramsey-records-4-14-151
+notes: >-
+  The graph file graphs/K4_K14_n150.g6 from J. A. Liu's ramsey_records repository (github.com/jamesal1/ramsey_records,
+  commit 7b62a3f), copied unchanged under its Apache-2.0 licence. It is a graph on 150 vertices with no
+  K_4 and no independent set of size 14. How Liu found it: Tabu search (AlphaEvolve's R(4,13) method). Liu's repository says Claude
+  (Anthropic) generated the code for the searches. Added here by the maintainer for the source's author.

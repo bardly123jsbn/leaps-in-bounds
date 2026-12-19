@@ -11989,3 +11989,115 @@ sidorenko-1995:
   doi: "https://doi.org/10.1007/BF01929486"
   notes: "Read. In covering numbers, C(n,m,p) = T(n,n-p,n-m). Section 6 gives T(n,5,3) for n <= 13, determined in Surányi (1971), Stanton and Bate (1980) and Boyer, Kreher, Radziszowski, Zou and Sidorenko (1994), without saying which: in range, C(8,5,3) = 8, C(9,6,4) = 12, C(10,7,5) = 20 and C(11,8,6) = 29. Section 8 (Construction 9) gives T(11,7,4) <= 17, C(11,7,4) <= 17, and says the construction is optimal for n <= 10 with T(10,7,4) = 10, C(10,6,3) = 10; its T(9,7,4) = 4, C(9,5,2) = 4, contradicts Mills's theorem (C(9,5,2) = 5), and its T(12,8,4) <= 26 doesn't fit C(12,8,4) = 12 (T(12,7,4) = C(12,8,5) = 26 was perhaps meant), so only T(11,7,4) <= 17 is taken from it. Dated by its received date."
   added_by: daniel-munro
+
+liu-2026-ramsey-records-5-12-225:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K5_K12_n224.g6, commit d87f62a, 2026-11-24."
+  date: "2026-11-24"
+  url: "https://github.com/jamesal1/ramsey_records/blob/d87f62aeba88b069abaa1d9cbff0a455e80a1168/graphs/K5_K12_n224.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 224 vertices (graphs/K5_K12_n224.g6, graph6) with no K_5 and no independent set of size 12, giving R(5,12) >= 225; the repository's page for it is records/K5_K12_n224.md. Method: Cayley graph on Z16 \u00d7 Z2 \u00d7 Z7 (multiplier orbits). Dated by the commit that first added the graph (the repository's own found date is 2026-11-24). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-5-13-238:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K5_K13_n237.g6, commit f544d67, 2026-11-28."
+  date: "2026-11-28"
+  url: "https://github.com/jamesal1/ramsey_records/blob/f544d6766771a97c6246689003e9e6ff19576a11/graphs/K5_K13_n237.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 237 vertices (graphs/K5_K13_n237.g6, graph6) with no K_5 and no independent set of size 13, giving R(5,13) >= 238; the repository's page for it is records/K5_K13_n237.md. Method: 3-block circulant on Z79 (cubic classes). Dated by the commit that first added the graph (the repository's own found date is 2026-11-25). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-5-15-287:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K5_K15_n286.g6, commit f544d67, 2026-11-28."
+  date: "2026-11-28"
+  url: "https://github.com/jamesal1/ramsey_records/blob/f544d6766771a97c6246689003e9e6ff19576a11/graphs/K5_K15_n286.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 286 vertices (graphs/K5_K15_n286.g6, graph6) with no K_5 and no independent set of size 15, giving R(5,15) >= 287; the repository's page for it is records/K5_K15_n286.md. Method: Circulant on Z286 (multiplier orbits). Dated by the commit that first added the graph (the repository's own found date is 2026-11-27). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-6-15-404:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K6_K15_n403.g6, commit 0edd74b, 2026-12-02."
+  date: "2026-12-02"
+  url: "https://github.com/jamesal1/ramsey_records/blob/0edd74b5663c3839d3b354dda80b890976ecf077/graphs/K6_K15_n403.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 403 vertices (graphs/K6_K15_n403.g6, graph6) with no K_6 and no independent set of size 15, giving R(6,15) >= 404; the repository's page for it is records/K6_K15_n403.md. Method: Circulant on Z403 (multiplier orbits). Dated by the commit that first added the graph (the repository's own found date is 2026-12-01). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-5-13-239:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K5_K13_n238.g6, commit 0edd74b, 2026-12-02."
+  date: "2026-12-02"
+  url: "https://github.com/jamesal1/ramsey_records/blob/0edd74b5663c3839d3b354dda80b890976ecf077/graphs/K5_K13_n238.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 238 vertices (graphs/K5_K13_n238.g6, graph6) with no K_5 and no independent set of size 13, giving R(5,13) >= 239; the repository's page for it is records/K5_K13_n238.md. Method: Cayley graph on the dihedral group D119. Dated by the commit that first added the graph (the repository's own found date is 2026-12-02). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-4-14-150:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K4_K14_n149.g6, commit 04a1e49, 2026-12-04."
+  date: "2026-12-04"
+  url: "https://github.com/jamesal1/ramsey_records/blob/04a1e490fcef09fdff6afcf007e0e4b8772b0f43/graphs/K4_K14_n149.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 149 vertices (graphs/K4_K14_n149.g6, graph6) with no K_4 and no independent set of size 14, giving R(4,14) >= 150; the repository's page for it is records/K4_K14_n149.md. Method: Vertex ladder from the Z127 cubic-residue graph (AlphaEvolve's R(4,15) method). Dated by the commit that first added the graph (the repository's own found date is 2026-12-04). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-4-14-151:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K4_K14_n150.g6, commit 7b62a3f, 2026-12-06."
+  date: "2026-12-06"
+  url: "https://github.com/jamesal1/ramsey_records/blob/7b62a3f837f2472ec2e7d1293266c80d8be76a84/graphs/K4_K14_n150.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 150 vertices (graphs/K4_K14_n150.g6, graph6) with no K_4 and no independent set of size 14, giving R(4,14) >= 151; the repository's page for it is records/K4_K14_n150.md. Method: Tabu search (AlphaEvolve's R(4,13) method). Dated by the commit that first added the graph (the repository's own found date is 2026-12-05). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-10-12-858:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K10_K12_n857.g6, commit 5ea9f99, 2026-12-10."
+  date: "2026-12-10"
+  url: "https://github.com/jamesal1/ramsey_records/blob/5ea9f99d4c20ae775455944d2814d1fbad5c5bee/graphs/K10_K12_n857.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 857 vertices (graphs/K10_K12_n857.g6, graph6) with no K_10 and no independent set of size 12, giving R(10,12) >= 858; the repository's page for it is records/K10_K12_n857.md. Method: Paley Q797 glued to a 36-vertex (10,3)-graph over a 24-vertex common part. Dated by the commit that first added the graph (the repository's own found date is 2026-12-06). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-10-12-857:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K10_K12_n856.g6, commit 4ae3ee7, 2026-12-06."
+  date: "2026-12-06"
+  url: "https://github.com/jamesal1/ramsey_records/blob/4ae3ee7646a2dc93729bab09aa94fc981dd6ec7c/graphs/K10_K12_n856.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 856 vertices (graphs/K10_K12_n856.g6, graph6) with no K_10 and no independent set of size 12, giving R(10,12) >= 857; the repository's page for it is records/K10_K12_n856.md. Method: Paley Q797 glued to a 35-vertex (10,3)-graph over a 24-vertex common part. Dated by the commit that first added the graph (the repository's own found date is 2026-12-06). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-10-14-1029:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K10_K14_n1028.g6, commit 4ae3ee7, 2026-12-06."
+  date: "2026-12-06"
+  url: "https://github.com/jamesal1/ramsey_records/blob/4ae3ee7646a2dc93729bab09aa94fc981dd6ec7c/graphs/K10_K14_n1028.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 1028 vertices (graphs/K10_K14_n1028.g6, graph6) with no K_10 and no independent set of size 14, giving R(10,14) >= 1029; the repository's page for it is records/K10_K14_n1028.md. Method: Four copies of Kuznetsov's Z251 circulant (complement) and three of K8 on a 7-cycle. Dated by the commit that first added the graph (the repository's own found date is 2026-12-06). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-7-15-601:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K7_K15_n600.g6, commit 3c1ac75, 2026-12-06."
+  date: "2026-12-06"
+  url: "https://github.com/jamesal1/ramsey_records/blob/3c1ac75b571acbcc14279dd828f8ad1b9e6523a5/graphs/K7_K15_n600.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 600 vertices (graphs/K7_K15_n600.g6, graph6) with no K_7 and no independent set of size 15, giving R(7,15) >= 601; the repository's page for it is records/K7_K15_n600.md. Method: Four copies of the 150-vertex (4,14)-graph (XXER Theorem 9). Dated by the commit that first added the graph (the repository's own found date is 2026-12-06). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-8-14-835:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K8_K14_n834.g6, commit 4ae3ee7, 2026-12-06."
+  date: "2026-12-06"
+  url: "https://github.com/jamesal1/ramsey_records/blob/4ae3ee7646a2dc93729bab09aa94fc981dd6ec7c/graphs/K8_K14_n834.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 834 vertices (graphs/K8_K14_n834.g6, graph6) with no K_8 and no independent set of size 14, giving R(8,14) >= 835; the repository's page for it is records/K8_K14_n834.md. Method: Four copies of H204 and three of K6 on a 7-cycle. Dated by the commit that first added the graph (the repository's own found date is 2026-12-06). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-9-13-897:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K9_K13_n896.g6, commit 3c1ac75, 2026-12-06."
+  date: "2026-12-06"
+  url: "https://github.com/jamesal1/ramsey_records/blob/3c1ac75b571acbcc14279dd828f8ad1b9e6523a5/graphs/K9_K13_n896.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 896 vertices (graphs/K9_K13_n896.g6, graph6) with no K_9 and no independent set of size 13, giving R(9,13) >= 897; the repository's page for it is records/K9_K13_n896.md. Method: Four copies of the Z16 x Z2 x Z7 (5,12)-graph (XXER Theorem 9). Dated by the commit that first added the graph (the repository's own found date is 2026-12-06). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-9-14-953:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K9_K14_n952.g6, commit 3c1ac75, 2026-12-06."
+  date: "2026-12-06"
+  url: "https://github.com/jamesal1/ramsey_records/blob/3c1ac75b571acbcc14279dd828f8ad1b9e6523a5/graphs/K9_K14_n952.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 952 vertices (graphs/K9_K14_n952.g6, graph6) with no K_9 and no independent set of size 14, giving R(9,14) >= 953; the repository's page for it is records/K9_K14_n952.md. Method: Four copies of the D119 (5,13)-graph (XXER Theorem 9). Dated by the commit that first added the graph (the repository's own found date is 2026-12-06). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-9-11-618:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K9_K11_n617.g6, commit 5ea9f99, 2026-12-10."
+  date: "2026-12-10"
+  url: "https://github.com/jamesal1/ramsey_records/blob/5ea9f99d4c20ae775455944d2814d1fbad5c5bee/graphs/K9_K11_n617.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 617 vertices (graphs/K9_K11_n617.g6, graph6) with no K_9 and no independent set of size 11, giving R(9,11) >= 618; the repository's page for it is records/K9_K11_n617.md. Method: AlphaEvolve's two R(9,11) pieces glued over an 18-vertex common part (17 before). Dated by the commit that first added the graph (the repository's own found date is 2026-12-07). The graph was not checked for this entry."
+  added_by: daniel-munro
+
+liu-2026-ramsey-records-4-11-103:
+  string: "J. A. Liu, ramsey_records: new lower bounds for small Ramsey numbers (GitHub repository), graphs/K4_K11_n102.g6, commit 5ea9f99, 2026-12-10."
+  date: "2026-12-10"
+  url: "https://github.com/jamesal1/ramsey_records/blob/5ea9f99d4c20ae775455944d2814d1fbad5c5bee/graphs/K4_K11_n102.g6"
+  notes: "Not peer reviewed. Self-archived explicit graph on 102 vertices (graphs/K4_K11_n102.g6, graph6) with no K_4 and no independent set of size 11, giving R(4,11) >= 103; the repository's page for it is records/K4_K11_n102.md. Method: Tabu search, AlphaEvolve R(4,13) method. Dated by the commit that first added the graph (the repository's own found date is 2026-12-10). The graph was not checked for this entry."
+  added_by: daniel-munro

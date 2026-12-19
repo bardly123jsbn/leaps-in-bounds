@@ -6,17 +6,10 @@ witness:
   format: generator
   file: cage-17-10-upper-2236960.py
   output: sparse6
-  output_sha256: "913f88e7debdbc453bcc4c1f128a29be25e8f180e715eb633b05eefe1cff23e3"
+  output_sha256: "3324e6abd5234a231dcbe1b202d317e981c1ab2eb65ed8cbdbea1913c0cd3006"
+  automorphisms: true
 submitted_by: himin397
 date: 2026-12-10
 source: hashimoto-2026-cages
-attestation:
-  by: himin397
-  checker: https://github.com/daniel-munro/leaps-in-bounds/blob/ea1944653ddf4e8dc3ef5de1b108cb9c32f08752/scripts/certificates/families/cage.py
-  command: python scripts/verify_certificates.py --dry-run cage-17-10-upper-2236960
-  notes: >-
-    The family's own checker, at the commit linked, ran the generator and passed its output in 7.9 hours
-    on a laptop (28328 s, with other checks running at the same time), which is over the time allowed for
-    checking here.
 notes: >-
-  A 17-regular graph of girth 10 on 2236960 vertices: the incidence graph of the split Cayley hexagon H(16) (2236962 vertices, girth 12), after Hashimoto's bipartite edge-bijection splice (Theorem 4.1(c)): delete the ends of an edge on a 12-cycle and join the other neighbours of one end one to one to those of the other, pairing the two neighbours on the cycle so that it closes into a 10-cycle. The generator is the code of ramuza0113-sketch's generators cage-7-12-upper-31458, cage-7-11-upper-31456, cage-8-10-upper-39214 and cage-10-10-upper-132858, with GF(16) = GF(2)[t]/(t^4 + t + 1) added to the field table and the base graphs and splices as functions; with q = 7 and 9 these functions give the outputs of those four certificates exactly. Built and checked by Claude Opus 5.5, an AI agent.
+  A 17-regular graph of girth 10 on 2236960 vertices: the incidence graph of the split Cayley hexagon H(16) (2236962 vertices, girth 12), after Hashimoto's bipartite edge-bijection splice (Theorem 4.1(c)): delete the ends of an edge on a 12-cycle and join the other neighbours of one end one to one to those of the other, pairing the two neighbours on the cycle so that it closes into a 10-cycle. The generator is the code of ramuza0113-sketch's generators cage-7-12-upper-31458, cage-7-11-upper-31456, cage-8-10-upper-39214 and cage-10-10-upper-132858, with GF(16) = GF(2)[t]/(t^4 + t + 1) added to the field table and the base graphs and splices as functions; with q = 7 and 9 these functions give the outputs of those four certificates exactly. Built and checked by Claude Opus 5.5, an AI agent. After the sparse6 line, the generator prints eight automorphisms, elements of G_2(16) that fix every neighbour of the deleted point and line, which give the checker 4890 orbits to search from (added by Claude Opus 5.5).

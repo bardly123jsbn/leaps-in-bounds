@@ -1,0 +1,24 @@
+constant: ramsey-6-8
+bound: lower
+value: 136
+kind: witness
+witness:
+  format: graph6
+  file: ramsey-6-8-lower-136.g6
+submitted_by:
+  github: StartupBros
+  name: Will Mitchell
+date: 2026-12-17
+notes: >-
+  An explicit 135-vertex (6, 8)-Ramsey graph G_135 (3,959 red edges, red degrees 37 to 66,
+  mean 58.65; 5,086 blue edges, blue degrees 68 to 97, mean 75.35; exact omega = 5 with
+  60,213 red K_5 cliques and alpha = 7 with 296,145 blue K_7 cliques; SHA-256
+  7cbc0afd632985c906e66601d2729ca18a8b1bce6f025f585ece129dbba13f23), improving the certified
+  and literature lower bound R(6, 8) >= 135 (cremer-2026b) by +1 and Exoo-Tatarevic (2015) /
+  Radziszowski DS1 Rev. 18 (134) by +2. Starting from a one-vertex extension of Cremer's
+  134-vertex witness n134-gpt-6.1-sol.g6, G_135 was found using AI-assisted C++ combinatorial
+  optimization (written with Claude and Gemini coding agents) combining breakout tabu descent,
+  locked barrier-dissolving local surgery, and non-resetting diffusive parallel tempering over
+  a Hamming-separated basin pool; on {0, ..., 133} it differs from Cremer's witness on 558 of
+  8,911 edges (6.26%) touching 129 of 134 vertices. Also certified by the companion pure-kernel
+  Lean 4 proof ramsey-6-8-lower-136-lean.

@@ -1,0 +1,15 @@
+constant: book-ramsey-3-12
+bound: upper
+value: 29
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.BookRamseyB3.Close29
+  theorem: LeapsInBounds.Proofs.BookRamseyB3.At29.upper12
+submitted_by: laserbear
+date: 2026-12-18
+notes: >-
+  A degree and page deficit count leaves two exceptional red triangle configurations. A
+  corner argument and the restrictions on cyclic binary adjacency words in a red
+  neighborhood eliminate them. The proof was found and formalized by OpenAI Codex under the
+  direction of laserbear. It uses the BookRamseyWeighted and BookRamseyGen libraries,
+  building on the methods of tre1d (#213, #220, #223) and HITESH4577 (#129).

@@ -1,0 +1,15 @@
+constant: book-ramsey-3-15
+bound: upper
+value: 35
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.BookRamseyB3.At35
+  theorem: LeapsInBounds.Proofs.BookRamseyB3.At35.upper15
+submitted_by: laserbear
+date: 2026-12-18
+notes: >-
+  A sharpened two-page edge bound eliminates a tight ordinary triangle of degrees 12,12,12.
+  Charges on red triangles and a count of paths of length two in the graph of zero-page red
+  edges give the contradiction. The proof was found and formalized by OpenAI Codex under the
+  direction of laserbear. It uses the BookRamseyWeighted and BookRamseyGen libraries,
+  building on the methods of tre1d (#213, #220, #223) and HITESH4577 (#129).

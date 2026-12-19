@@ -242,6 +242,19 @@ Formal statements are in [`formal/LeapsInBounds/Statements/Cage.lean`](../formal
 
 Witnesses can certify upper bounds only. A witness for `n(k,g) <= n` is a `k`-regular graph of girth exactly `g` on `n` vertices.
 
+The checker finds the girth by a breadth-first search from every vertex, 512 at a time, which takes about `n^2 k g / 128` word operations: hours for a graph of a million vertices or more. Large records are mostly algebraic constructions with many automorphisms, and a witness can give some of them to make this much faster. Add `automorphisms: true` to the witness, use `format: sparse6` (or a [generator](#generators) with `output: sparse6`), and write the graph on the first line, followed by one automorphism per line: the vertices that `0, 1, ..., n - 1` map to, as decimal numbers separated by spaces. For example, a Cayley graph joining each element `x` of a group to `x s` for `s` in a connection set has the automorphisms `x -> h x`, so a few generators `h` of the group give a single orbit (or a few, for generators of a subgroup):
+
+```yaml
+witness:
+  format: generator
+  file: cage-5-16-upper-3869736.py
+  output: sparse6
+  output_sha256: "..."
+  automorphisms: true
+```
+
+The checker checks that each automorphism maps the vertices one to one onto themselves and the edges onto themselves, finds the orbits of the group they generate, and searches only from the least vertex of each orbit. A search never finds a cycle shorter than the girth, and finds one as short from any vertex of a shortest cycle, which an automorphism moves to a shortest cycle through every other vertex of its orbit, so the girth found is the same. A group with up to a few hundred orbits costs about as much as a transitive one, since the searches run 512 at a time, and the automorphisms don't need to generate the whole automorphism group. Checking an automorphism costs about as much as sorting the edges. The lines are read one at a time, so a generator's output can be larger than the [size limit](#size-limit) for reading it all at once.
+
 ### Degree-diameter problem: `degree-diameter-{d}-{k}`
 
 Formal statements are in [`formal/LeapsInBounds/Statements/DegreeDiameter.lean`](../formal/LeapsInBounds/Statements/DegreeDiameter.lean):
@@ -389,6 +402,17 @@ Witnesses can certify lower bounds only. A witness for `R_k(3) >= n` is a colori
 
 - `format: edge-coloring`: a string of `(n - 1)(n - 2) / 2` colors, those of the edges `(0, 1), (0, 2), …, (0, n - 2), (1, 2), …, (n - 3, n - 2)` in that order, with no monochromatic triangle.
 - `format: coloring`: a string of `n - 2` colors, those of the differences `1, …, n - 2`, where the edge between `u` and `v` gets the color of `|u - v|`. A triangle `a < b < d` is monochromatic when `b - a`, `d - b` and their sum `d - a` have the same color, so this is a Schur coloring of `1, …, n - 2`, and a witness for `S(k) >= n - 2` is also one for `R_k(3) >= n`.
+
+### Three-color Ramsey numbers: `three-color-ramsey-{r}-{s}-{t}`
+
+Formal statements are in [`formal/LeapsInBounds/Statements/ThreeColorRamsey.lean`](../formal/LeapsInBounds/Statements/ThreeColorRamsey.lean), where an edge coloring of `K_n` is a function `c : Fin n → Fin n → Fin 3`, with `c a b` the color of the edge between `a < b`:
+
+- `LowerBound r s t n` means `R(r,s,t) >= n`: some coloring of the edges of `K_{n - 1}` with colors `0`, `1` and `2` has no `K_r` in color `0`, no `K_s` in color `1` and no `K_t` in color `2`.
+- `UpperBound r s t n` means `R(r,s,t) <= n`: every such coloring of the edges of `K_n` has one of them.
+
+Constants are listed with `r <= s <= t`, so a witness gives color `0` to the edges avoiding the smallest clique and color `2` to those avoiding the largest.
+
+Witnesses can certify lower bounds only. A witness for `R(r,s,t) >= n` uses `format: edge-coloring`: a string of `(n - 1)(n - 2) / 2` colors from `0` to `2`, those of the edges `(0, 1), (0, 2), …, (0, n - 2), (1, 2), …, (n - 3, n - 2)` of `K_{n - 1}` in that order, with no `K_r` in color `0`, no `K_s` in color `1` and no `K_t` in color `2`. The checker searches each color class for cliques as for [Ramsey numbers](#ramsey-numbers-ramsey-r-s), which is fastest when the coloring is circulant: when the edge between `u` and `v` has a color that depends only on `|u - v| mod (n - 1)`.
 
 ### Optimal Golomb rulers: `golomb-ruler-{n}`
 

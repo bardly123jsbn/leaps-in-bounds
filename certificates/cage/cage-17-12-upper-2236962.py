@@ -6,6 +6,10 @@ This is the generator of cage-10-12-upper-132860 (H(9)) with GF(11), GF(13)
 and GF(16) added to the field table and the sparse6 header written in its
 long form, for graphs of 258048 or more vertices. The routine supports
 field orders 5, 7, 8, 9, 11, 13 and 16.
+
+After the sparse6 line, each further line is an automorphism of the graph,
+from the subgroup SL(3, q) of G_2(q) (see automorphisms below), in the
+automorphism format of the cage checker.
 """
 import itertools
 import sys
@@ -127,7 +131,7 @@ def hexagon_lines(order):
             else:
                 lines.append(tuple(sorted(line)))
     assert len(lines) == len(points) == sum(order**i for i in range(6))
-    return sorted(lines)
+    return points, sorted(lines)
 
 
 def encode_incidence(lines):
@@ -165,5 +169,38 @@ def encode_incidence(lines):
     output.append(10)
     return bytes(output)
 
+def automorphisms(order, points, lines):
+    """Automorphisms of the incidence graph from the subgroup SL(3, q) of
+    G_2(q): the point (a, v, w), with v = (b, c, d) and w = (e, f, g), maps to
+    (a, A v, A^-T w) for A in SL(3, q), which is an automorphism of the split
+    octonions in Zorn's vector-matrix form, so it maps points to points and
+    lines to lines. Each is given as the vertex each vertex maps to, with the
+    points numbered first, then the lines, as in encode_incidence."""
+    add, mul, negative, inverse = field_tables(order)
+    point_id = {p: i for i, p in enumerate(points)}
+    line_id = {(line[0], line[1]): i for i, line in enumerate(lines, len(lines))}
+    generators = [
+        # v -> P v and w -> P w, for the cyclic permutation matrix P
+        lambda a, b, c, d, e, f, g: (a, d, b, c, g, e, f),
+        # v -> E v and w -> E^-T w, for E = I + E_12
+        lambda a, b, c, d, e, f, g: (a, add[b][c], c, d, e, add[f][negative[e]], g),
+        # v -> D v and w -> D^-1 w, for D = diag(t, 1/t, 1), t a generator of GF(16)*
+        lambda a, b, c, d, e, f, g: (a, mul[2][b], mul[inverse[2]][c], d, mul[inverse[2]][e], mul[2][f], g),
+    ]
+    for generator in generators:
+        image = []
+        for point in points:
+            mapped = generator(*point)
+            scale = mul[inverse[next(x for x in mapped if x)]]
+            image.append(point_id[tuple(scale[x] for x in mapped)])
+        for line in lines:
+            first, second = sorted(image[p] for p in line)[:2]
+            image.append(line_id[first, second])
+        yield image
+
+
 if __name__ == "__main__":
-    sys.stdout.buffer.write(encode_incidence(hexagon_lines(16)))
+    points, lines = hexagon_lines(16)
+    sys.stdout.buffer.write(encode_incidence(lines))
+    for image in automorphisms(16, points, lines):
+        sys.stdout.write(" ".join(map(str, image)) + "\n")

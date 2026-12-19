@@ -1,0 +1,14 @@
+constant: book-ramsey-3-14
+bound: lower
+value: 32
+kind: witness
+witness:
+  format: graph6
+  data: '^lSiQafDsMPEGRTBAS\OppCgbDY@eaP?iDR`gcoO`uQBD@uWFGPAWUCqoOwWiXU_i_@iuL?eYBCG`Zg'
+submitted_by: laserbear
+date: 2026-12-18
+notes: >-
+  laserbear found this coloring on April 10, 2026 by a multithreaded tabu search without AI
+  assistance. Its relationship to the 33-vertex construction for (3,15) was identified later
+  with OpenAI Codex. The same 31-vertex coloring yields the witness for (3,13) after one
+  edge change and one vertex deletion.

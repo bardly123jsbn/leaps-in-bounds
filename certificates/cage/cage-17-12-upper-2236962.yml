@@ -6,15 +6,9 @@ witness:
   format: generator
   file: cage-17-12-upper-2236962.py
   output: sparse6
-  output_sha256: "aa323df26739b165907d9626f6f17906cbf7ab3e76ba0d428156479479b73530"
+  output_sha256: "b7ddb86edcdcf9e03d9c29163abdf4408d84f3ee6dbce6542690fdc2e40461bb"
+  automorphisms: true
 submitted_by: himin397
 date: 2026-12-06
 source: benson-1966
-attestation:
-  by: himin397 (with Claude Fable 5.2, an AI agent)
-  checker: https://github.com/daniel-munro/leaps-in-bounds/blob/f8ab9851e9abf00f9cdd0c2ee6d58ae3b52cf5e9/scripts/certificates/families/cage.py
-  command: python scripts/verify_certificates.py --dry-run cage-17-12-upper-2236962
-  notes: >-
-    The family's own checker, at the commit linked, ran the generator and passed its output in 5.7 hours on a laptop
-    (20513 s), which is over the time allowed for checking here.
-notes: 'The point-line incidence graph of the split Cayley hexagon H(16), realizing Benson''s 1966 bound: a 17-regular graph of girth 12 on 2(16^5 + 16^4 + 16^3 + 16^2 + 16 + 1) = 2236962 vertices, which is the Moore bound. The generator is the one of cage-10-12-upper-132860 (H(9), by seshat1789) with GF(16) = GF(2)[t]/(t^4 + t + 1) added to its field table and the sparse6 header written in the long form that graphs of 258048 or more vertices need. It runs in about 6 minutes and prints 73 MB. Run and checked by Claude Fable 5.2, an AI agent.'
+notes: 'The point-line incidence graph of the split Cayley hexagon H(16), realizing Benson''s 1966 bound: a 17-regular graph of girth 12 on 2(16^5 + 16^4 + 16^3 + 16^2 + 16 + 1) = 2236962 vertices, which is the Moore bound. The generator is the one of cage-10-12-upper-132860 (H(9), by seshat1789) with GF(16) = GF(2)[t]/(t^4 + t + 1) added to its field table and the sparse6 header written in the long form that graphs of 258048 or more vertices need. It runs in about 6 minutes and prints 73 MB of sparse6, followed by three automorphisms from the subgroup SL(3, 16) of G_2(16), which give the checker 6 orbits to search from (added by Claude Opus 5.5). Run and checked by Claude Fable 5.2, an AI agent.'
