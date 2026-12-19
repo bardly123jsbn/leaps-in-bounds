@@ -1,0 +1,27 @@
+constant: cage-5-16
+bound: upper
+value: 1030200
+kind: witness
+witness:
+  format: generator
+  file: cage-5-16-upper-1030200.py
+  output: sparse6
+  output_sha256: "060ed5d6c2d49ba281de9da2d5be7e10ead482f250f286cdc70903bd6142740c"
+  automorphisms: true
+submitted_by: bardly123jsbn
+date: 2026-12-19
+notes: >-
+  Bipartite Cayley graph of PGL(2, 101), of order 101 * (101^2 - 1) = 1030200, on five icosians of norm 2 reduced
+  mod a prime over 101 (an inverse pair and three involutions), 1855368 vertices fewer than the previous record
+  2885568. The icosians are the maximal order of the quaternion algebra (-1, -1) over Q(sqrt 5); 2 is inert there,
+  with residue field GF(4), so the icosians of norm a power of 2 act on a 5-regular tree, and five of norm 2 that
+  are closed under inverses and take a vertex to its five neighbours generate a group acting simply transitively on
+  it, the degree-5 analogue of the Lubotzky-Phillips-Sarnak generators (which need the degree minus one to be a
+  prime). The five here are those that reduce mod sqrt 5 to one involution of PGL(2, 5) outside PSL(2, 5). The same
+  five give bipartite graphs of girth 10, 12, 12, 12, 14, 16, 12, 16, 16, 16 in PGL(2, q) for q = 11, 19, 29, 59, 61,
+  101, 109, 131, 139, 149, the primes below 150 that split in Q(sqrt 5) and have 2 as a non-square. No source for
+  this family was found or read; it follows the general theory of Ramanujan graphs from quaternion algebras over
+  totally real fields. Connected, 5-regular, bipartite, exact girth 16. The generator runs in about 7 s and prints
+  9.0 MB of sparse6, followed by two automorphisms, left multiplication by [[1, 1], [0, 1]] and [[0, 1], [1, 0]],
+  which generate PSL(2, 101) and so give the checker 2 orbits to search from. Found by Claude (Fable 5.2), an AI
+  agent, by constructing the family and computing its girths, not by a search over generating sets.
