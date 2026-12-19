@@ -1,0 +1,24 @@
+constant: cage-6-13
+bound: upper
+value: 647460
+kind: witness
+witness:
+  format: generator
+  file: cage-6-13-upper-647460.py
+  output: sparse6
+  output_sha256: "ce19e87d1e94fca9a1092e6b2ceb0b25f4ec51ed51a3e034b6ca09572d72b17e"
+  automorphisms: true
+submitted_by: bardly123jsbn
+date: 2026-12-19
+notes: >-
+  Cayley graph of PSL(2, 109), of order 109 * (109^2 - 1) / 2 = 647460, on six quaternions of norm 5 in the maximal
+  order Z + Z i + Z (1 + j)/2 + Z (i + k)/2 of the rational quaternion algebra with i^2 = -1, j^2 = -3 (ramified at
+  3 and infinity, class number one, 12 units): 1 +- 2i and 1 +- i +- k, three conjugate pairs, reduced mod 109.
+  They take a vertex of the 6-regular tree of PGL(2, Q_5) to its six neighbours, so they generate a group acting
+  simply transitively on it, as the Lubotzky-Phillips-Sarnak generators do in the Hurwitz order; 5 is a square mod
+  109, so the graph lies in PSL(2, 109) and is not bipartite. Of the 14 such sets in this order, two have girth 13
+  at q = 109; no such set in the maximal orders of discriminant 2, 3, 7 or 13 has girth 13 in PSL(2, q) for
+  q from 59 to 107. Connected, 6-regular, exact girth 13. The generator runs in about 5 s and prints 6.8 MB of sparse6,
+  followed by two automorphisms, left multiplication by [[1, 1], [0, 1]] and [[0, 1], [-1, 0]], which generate
+  PSL(2, 109) and so give the checker a single orbit. Found by Claude (Fable 5.2), an AI agent, by computing the
+  girth of every such set, not by a search over arbitrary generating sets.

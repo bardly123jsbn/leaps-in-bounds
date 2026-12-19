@@ -1,27 +1,25 @@
-"""Generate a (6, 14)-graph of order 1294920: a bipartite Cayley graph of
-PGL(2, 109) on six involutions, the vertices of the icosahedron.
+"""Generate a (6, 14)-graph of order 1092624: a bipartite Cayley graph of
+PGL(2, 103) on six Hurwitz quaternions of norm 5.
 
-The icosians are the maximal order, with 120 units, of the quaternion algebra
-(-1, -1) over Q(sqrt 5). With phi = (1 + sqrt 5) / 2, the six pure icosians
-i +- phi j, j +- phi k, k +- phi i (the twelve vertices (0, +-1, +-phi) of the
-icosahedron and its cyclic shifts, up to sign) have norm 2 + phi = sqrt 5 * phi,
-a generator of the prime over 5, whose residue field is GF(5). The icosians
-of norm a power of it, up to scalars, act on a 6-regular tree; the units fix a
-vertex and move its 6 neighbours as A5, and these six involutions take it to
-its six neighbours, so they generate a group acting simply transitively on
-the tree, as the Lubotzky-Phillips-Sarnak generators do for the integer
-quaternions. Each is written (a0, a1, a2, a3) for a0 + a1 i + a2 j + a3 k
-with each coordinate (m + n sqrt 5) / 4 given as (m, n).
+The Hurwitz quaternions are the maximal order of the rational quaternion
+algebra with i^2 = j^2 = -1, with 24 units. Those of norm a power of 5, up to
+scalars, act on the 6-regular tree of PGL(2, Q_5), and a set of six of norm
+5 that is closed under conjugation up to sign and takes the vertex fixed by
+the units to its six neighbours generates a group acting simply transitively
+on the tree. The Lubotzky-Phillips-Sarnak generators 1 +- 2i, 1 +- 2j,
+1 +- 2k are one such set; up to conjugation by the units there are 152. The
+one used here is
 
-The graph is their Cayley graph mod a prime over 109: sqrt 5 -> 21, and
-a0 + a1 i + a2 j + a3 k -> [[a0 + a1 x + a3 y, a2 + a3 x - a1 y],
-[-a2 + a3 x - a1 y, a0 - a1 x - a3 y]] with (x, y) = (0, 33), a solution of
-x^2 + y^2 + 1 = 0 mod 109. Each matrix has determinant 2 + phi = 13, a
-non-square mod 109, so the graph is bipartite.
+    (3 +- 3i +- (j + k)) / 2  (four elements, two conjugate pairs),
+    2j + k,  j + 2k           (two involutions).
+
+The graph is their Cayley graph mod 103, under i -> [[0, -1], [1, 0]],
+j -> [[u, v], [v, -u]] with (u, v) = (2, 43), u^2 + v^2 = -1 mod 103. Each
+matrix has determinant 5, a non-square mod 103, so the graph is bipartite.
 
 The graph joins g to g*s for the generators s, so left multiplication by any
 element h of the group, g -> h*g, is an automorphism. After the sparse6 line,
-one line for each of two such elements, of order 109 and 2, gives the vertex
+one line for each of two such elements, of order 103 and 2, gives the vertex
 that each vertex maps to (the automorphism format of the cage checker).
 """
 from array import array
@@ -29,27 +27,26 @@ import sys
 
 
 def main():
-    p = 109
-    root5 = 21
-    x, y = 0, 33
-    assert (root5 * root5 - 5) % p == 0 and (x * x + y * y + 1) % p == 0
-    icosians = [
-        ((0, 0), (4, 0), (2, 2), (0, 0)),
-        ((0, 0), (4, 0), (-2, -2), (0, 0)),
-        ((0, 0), (0, 0), (4, 0), (2, 2)),
-        ((0, 0), (0, 0), (4, 0), (-2, -2)),
-        ((0, 0), (2, 2), (0, 0), (4, 0)),
-        ((0, 0), (-2, -2), (0, 0), (4, 0)),
-    ]
-    quarter = pow(4, p - 2, p)
+    p = 103
+    a, u, v = -1, 2, 43
+    assert (u * u - a * v * v - (-1)) % p == 0
+    # twice the coordinates (c0, c1, c2, c3) of c0 + c1 i + c2 j + c3 k
+    doubled = [(3, 3, 1, 1), (3, 3, -1, -1), (3, -3, 1, 1), (3, -3, -1, -1), (0, 0, 4, 2), (0, 0, 2, 4)]
+    half = (p + 1) // 2
     gens_raw = []
-    for icosian in icosians:
-        a0, a1, a2, a3 = [(m + n * root5) * quarter % p for m, n in icosian]
+    for quaternion in doubled:
+        c0, c1, c2, c3 = [c * half % p for c in quaternion]
+        # i -> [[0, a], [1, 0]], j -> [[u, -a v], [v, -u]], k = i j -> [[a v, -a u], [u, -a v]]
         gens_raw.append(
-            ((a0 + a1 * x + a3 * y) % p, (a2 + a3 * x - a1 * y) % p, (-a2 + a3 * x - a1 * y) % p, (a0 - a1 * x - a3 * y) % p)
+            (
+                (c0 + c2 * u + c3 * a * v) % p,
+                (c1 * a - c2 * a * v - c3 * a * u) % p,
+                (c1 + c2 * v + c3 * u) % p,
+                (c0 - c2 * u - c3 * a * v) % p,
+            )
         )
     n = p * (p * p - 1)
-    assert n == 1294920
+    assert n == 1092624
     p2 = p * p
     p3 = p2 * p
     inv_p = [0] + [pow(x, p - 2, p) for x in range(1, p)]
@@ -184,9 +181,9 @@ def main():
 
 
 def elements():
-    """The elements of PGL(2, 109) as (a, b, c, d), in the order of their
+    """The elements of PGL(2, 103) as (a, b, c, d), in the order of their
     vertex numbers: (1, b, c, d) with d != b*c, then (0, 1, c, d) with c != 0."""
-    p = 109
+    p = 103
     for b in range(p):
         for c in range(p):
             bc = (b * c) % p
