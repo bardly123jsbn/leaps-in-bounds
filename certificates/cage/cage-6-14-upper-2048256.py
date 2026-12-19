@@ -1,20 +1,32 @@
-"""Generate the (6, 14)-Cayley graph of order 4330584 over PGL(2, 163)."""
+"""Generate the (6, 14)-graph of order 2048256: the Lubotzky-Phillips-Sarnak
+Ramanujan graph X^{5,127}, a bipartite Cayley graph of PGL(2, 127).
+
+The six generators are the images mod 127 of the integer quaternions
+a + bi + cj + dk of norm 5 with a = 1 and one of b, c, d equal to 2 or -2,
+under the map to [[a + bx + dy, c + dx - by], [-c + dx - by, a - bx - dy]]
+with (x, y) = (2, 54), a solution of x^2 + y^2 + 1 = 0 mod 127. Each has
+determinant 5, a non-square mod 127, so the graph is bipartite.
+
+The graph joins g to g*s for the generators s, so left multiplication by any
+element h of the group, g -> h*g, is an automorphism. After the sparse6 line,
+one line for each of two such elements, of order 127 and 2, gives the vertex
+that each vertex maps to (the automorphism format of the cage checker).
+"""
 from array import array
 import sys
 
 
 def main():
-    p = 163
+    p = 127
+    x, y = 2, 54
+    assert (x * x + y * y + 1) % p == 0
+    quaternions = [(1, 2, 0, 0), (1, -2, 0, 0), (1, 0, 2, 0), (1, 0, -2, 0), (1, 0, 0, 2), (1, 0, 0, -2)]
     gens_raw = [
-        (1, 153, 161, 119),
-        (1, 22, 37, 100),
-        (1, 148, 34, 162),
-        (1, 97, 29, 162),
-        (1, 45, 141, 162),
-        (1, 75, 74, 162),
+        ((a + b * x + d * y) % p, (c + d * x - b * y) % p, (-c + d * x - b * y) % p, (a - b * x - d * y) % p)
+        for a, b, c, d in quaternions
     ]
     n = p * (p * p - 1)
-    assert n == 4330584
+    assert n == 2048256
     p2 = p * p
     p3 = p2 * p
     inv_p = [0] + [pow(x, p - 2, p) for x in range(1, p)]
@@ -126,6 +138,41 @@ def main():
         output.append(63 + (buf << pad) + (1 << pad) - 1)
     output.append(10)
     sys.stdout.buffer.write(output)
+
+    # Automorphisms: left multiplication by h, for h = [[1, 1], [0, 1]] and
+    # [[0, 1], [1, 0]], vertex by vertex in the order numbered above
+    for ha, hb, hc, hd in [(1, 1, 0, 1), (0, 1, 1, 0)]:
+        images = array("i", [0]) * n
+        v = 0
+        for a, b, c, d in elements():
+            na = (ha * a + hb * c) % p
+            nb = (ha * b + hb * d) % p
+            nc = (hc * a + hd * c) % p
+            nd = (hc * b + hd * d) % p
+            if na:
+                ia = inv_p[na]
+                code = ((nb * ia) % p) * p2 + ((nc * ia) % p) * p + ((nd * ia) % p)
+            else:
+                ib = inv_p[nb]
+                code = p3 + ((nc * ib) % p) * p + ((nd * ib) % p)
+            images[v] = code_to_id[code]
+            v += 1
+        sys.stdout.write(" ".join(map(str, images)) + "\n")
+
+
+def elements():
+    """The elements of PGL(2, 127) as (a, b, c, d), in the order of their
+    vertex numbers: (1, b, c, d) with d != b*c, then (0, 1, c, d) with c != 0."""
+    p = 127
+    for b in range(p):
+        for c in range(p):
+            bc = (b * c) % p
+            for d in range(p):
+                if d != bc:
+                    yield 1, b, c, d
+    for c in range(1, p):
+        for d in range(p):
+            yield 0, 1, c, d
 
 
 if __name__ == "__main__":

@@ -1,0 +1,24 @@
+constant: cage-6-14
+bound: upper
+value: 2048256
+kind: witness
+witness:
+  format: generator
+  file: cage-6-14-upper-2048256.py
+  output: sparse6
+  output_sha256: "71be3535f80febd8299479ab43a28073ed4f15ab5610d1b237366ae6cfba5a6f"
+  automorphisms: true
+submitted_by: bardly123jsbn
+date: 2026-12-19
+notes: >-
+  The Lubotzky-Phillips-Sarnak Ramanujan graph X^{5,127} (Combinatorica 8, 1988, extended to q = 3 mod 4 in the
+  standard way): the bipartite Cayley graph of PGL(2, 127), of order 127 * (127^2 - 1) = 2048256, on the six
+  integer quaternions of norm 5 reduced mod 127. This is not a new construction: Biggs and Boshier's girth formula
+  for these graphs (J. Combin. Theory Ser. B 49, 1990), 2 * ceil(2 * log_5 q) when 5 is a non-square mod q, gives
+  girth 14 for 125 < q < 280, so this graph and X^{5,137} (2571216 vertices) have been below the
+  Lazebnik-Ustimenko-Woldar value 9882516 since 1990; the formula was recalled, not read, and the girth here rests
+  on the checker. 12144 vertices fewer than the previous record 2060400. Connected, 6-regular, bipartite, exact
+  girth 14, diameter 13. The generator runs in about 11 s and prints 22.5 MB of sparse6, followed by two
+  automorphisms, left multiplication by [[1, 1], [0, 1]] and [[0, 1], [1, 0]], which generate PSL(2, 127) and so
+  give the checker 2 orbits to search from. Found by Claude (Fable 5.2), an AI agent, while checking the superseded
+  submission cage-6-14-upper-4330584 against the classical literature.

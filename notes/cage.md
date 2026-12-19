@@ -49,6 +49,8 @@ In every group with abelian derived subgroup (including `AGL(1, R)` and every me
 
 Including involutions among the generators (all-involution or hybrid pair+involution sets) reaches smaller primes in the same groups: `(4, 16) <= 79464` from 4 involutions in `PGL(2, 43) \ PSL(2, 43)` (an exhaustive search over all 235,280 non-involution generator pairs in `PGL(2, 43) \ PSL(2, 43)` found no girth-16 graph), `(5, 13) <= 113460` from 2 inverse pairs and 1 involution in `PSL(2, 61)`, and `(5, 14) <= 300696` from 2 inverse pairs and 1 involution in `PGL(2, 67) \ PSL(2, 67)`.
 
+The Lubotzky-Phillips-Sarnak graphs X^{p,q} are Cayley graphs in the same groups, on the p + 1 integer quaternions of norm p reduced mod q: PGL(2, q), bipartite, when p is a non-square mod q, and PSL(2, q) otherwise. For p = 5 (degree 6) the bipartite ones, built for every prime q < 200, have girth 6 for q = 7; 8 for 13, 17, 23; 10 for 37, 47; 12 for 43, 53, 67, 73, 83, 97, 103, 107, 113; and 14 for 127, 137, 157, 163, 167, 173, 193, 197. This is 2 * ceil(2 * log_5 q), the formula remembered from Biggs and Boshier 1990 (not read), except for q = 43 and 53, where it is 2 more. So `(6, 14) <= 2048256` (q = 127) is a graph from the 1988 literature, and searches over other generating sets of PGL(2, q) for (6, 14) only gain for q < 127. The same formula puts the first girth-16 graph of degree 6 at q = 283 (22664904 vertices, not built). Deleting a perfect matching from a bipartite graph lowers the degree by one and keeps the girth at least as large, but gives nothing near the degree-5 records.
+
 ## Cyclic voltage lifts
 
 For girth 7, 9, 10, 11 and 13 to 16, graphs are lifts of a small base graph over `Z_m`:
