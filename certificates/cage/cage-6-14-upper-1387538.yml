@@ -1,0 +1,23 @@
+constant: cage-6-14
+bound: upper
+value: 1387538
+kind: witness
+witness:
+  format: generator
+  file: cage-6-14-upper-1387538.py
+  output: sparse6
+  output_sha256: "7ec938891e0d7d0bb84cfa5fe6d1aaf740fb9b17d75770e5ea0729e1817b8a76"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-18
+notes: >-
+  The bipartite double cover of a Cayley graph of the Frobenius group Z_6869 x| Z_101 (order 693769, product
+  (x, y)(u, v) = (x + u mod 101, y r^u + v mod 6869) with r = 3877 of order 101 mod 6869), that is, the Cayley graph
+  of the group x Z_2 with connection set S x {1}, where S is (68, 4741), (7, 6818) and (17, 1054) and their
+  inverses: 2 * 693769 = 1387538 vertices, improving the bound of 2060400 of cage-6-14-upper-2060400. The cover's
+  girth is the least of the even relation lengths of S and twice the odd ones; Cay(Z_6869 x| Z_101, S) itself has
+  girth 11, but no even relation shorter than 14, so the cover has girth 14. The group has odd order, with no elements
+  of order below 101 other than the identity, so there are no short power relations. Found by Claude Opus 5.5, an AI
+  agent, with a random search over sets of three generators testing that the ball of radius 6 in the double cover is
+  a tree, keyed by element and parity of depth (one set was found in a run of at most 25 million trials).
+  The generator also prints left multiplication by each (s, 1), for s one of the three generators, as automorphisms; they generate the group x Z_2, which acts transitively, so the checker searches from one vertex.
