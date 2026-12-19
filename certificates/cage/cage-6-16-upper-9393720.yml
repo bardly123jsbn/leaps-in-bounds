@@ -1,0 +1,23 @@
+constant: cage-6-16
+bound: upper
+value: 9393720
+kind: witness
+witness:
+  format: generator
+  file: cage-6-16-upper-9393720.py
+  output: sparse6
+  output_sha256: "08fbe85da586d53e2018b34da2c39d8785d7393c272004c835007f00365b31af"
+  automorphisms: true
+submitted_by: bardly123jsbn
+date: 2026-12-19
+notes: >-
+  Bipartite Cayley graph of PGL(2, 211), of order 211 * (211^2 - 1) = 9393720, on the six icosahedral involutions
+  i +- phi j, j +- phi k, k +- phi i (icosians of norm 2 + phi, phi = (1 + sqrt 5) / 2) reduced mod a prime over
+  211: the family of cage-6-14-upper-1294920, at the first prime where it has girth 16. The previous bound was
+  69177612 (Lazebnik-Ustimenko-Woldar 1997). Of the 7238 inverse-closed sets of six icosians of that norm taking a
+  vertex of the tree to its six neighbours, none has girth 16 in PGL(2, q) for q = 131, 149, 151, 191; q = 229 and
+  the other sets at q = 211 were not tried. Connected, 6-regular, bipartite, exact girth 16. The generator runs in
+  about a minute and prints 117.5 MB of sparse6, followed by two automorphisms, left multiplication
+  by [[1, 1], [0, 1]] and [[0, 1], [1, 0]], which generate PSL(2, 211) and so give the checker 2 orbits to search
+  from; the checker took 55 s on the output. Found by Claude (Fable 5.2), an AI agent, by constructing the family
+  and computing its girths.

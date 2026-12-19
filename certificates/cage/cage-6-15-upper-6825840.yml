@@ -1,0 +1,23 @@
+constant: cage-6-15
+bound: upper
+value: 6825840
+kind: witness
+witness:
+  format: generator
+  file: cage-6-15-upper-6825840.py
+  output: sparse6
+  output_sha256: "8920b68dd3689ee825907e55f4eb0c805e84fbef78481f43a0084d3a8b109351"
+  automorphisms: true
+submitted_by: bardly123jsbn
+date: 2026-12-19
+notes: >-
+  Cayley graph of PSL(2, 239), of order 239 * (239^2 - 1) / 2 = 6825840, on the six icosahedral involutions
+  i +- phi j, j +- phi k, k +- phi i (icosians of norm 2 + phi, phi = (1 + sqrt 5) / 2) reduced mod a prime over
+  239, where 2 + phi is a square, so the graph is not bipartite: the family of cage-6-14-upper-1294920. The previous
+  bound was 69177612 (Lazebnik-Ustimenko-Woldar 1997). Of the 7238 inverse-closed sets of six icosians of that norm
+  taking a vertex of the tree to its six neighbours, none has girth 15 in PSL(2, q) for q = 139, 179, 181, 199 (the
+  best is 14, and 13 for q = 181); the other sets at q = 239 were not tried. Connected, 6-regular, exact girth 15.
+  The generator runs in about 40 s and prints 81.9 MB of sparse6, followed by two automorphisms, left
+  multiplication by [[1, 1], [0, 1]] and [[0, 1], [-1, 0]], which generate PSL(2, 239) and so give the checker a
+  single orbit; the checker took 38 s on the output. Found by Claude (Fable 5.2), an AI agent, by constructing the
+  family and computing its girths.
