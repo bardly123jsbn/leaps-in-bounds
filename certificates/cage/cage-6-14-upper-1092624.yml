@@ -17,9 +17,7 @@ notes: >-
   norm 5, up to conjugation by the units, that are closed under conjugation and take a vertex of the 6-regular tree
   to its six neighbours; each generates a group acting simply transitively on the tree, and so gives a Cayley graph
   of PGL(2, q) or PSL(2, q) for every prime q. Three of the 152 have girth 14 at q = 103, where the LPS set has
-  girth 12 and first reaches 14 at q = 127. This replaces the icosian graph on 1294920 vertices of an earlier commit
-  of this pull request (PGL(2, 109), the six icosians i +- phi j, j +- phi k, k +- phi i), which notes/cage.md
-  records. Connected, 6-regular, bipartite, exact girth 14. The generator runs in about 9 s and prints 12.0 MB of
+  girth 12 and first reaches 14 at q = 127. Connected, 6-regular, bipartite, exact girth 14. The generator runs in about 9 s and prints 12.0 MB of
   sparse6, followed by two automorphisms, left multiplication by [[1, 1], [0, 1]] and [[0, 1], [1, 0]], which
   generate PSL(2, 103) and so give the checker 2 orbits to search from. Found by Claude (Fable 5.2), an AI agent, by
   computing the girth of every such set, not by a search over arbitrary generating sets.
